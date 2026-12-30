@@ -1,7 +1,8 @@
 # Jatin Shinde Portfolio — v3 Report
 
 **File:** `jatin-portfolio-final-v3.html`, served at `/` by a `vercel.json` rewrite.
-**Branch:** `claude/busy-volta-5rtmib`.
+**Branch:** `claude/busy-volta-5rtmib`. v3 build commit `8a39840`.
+**Preview (Vercel project portfolio-p9cf, the one that owns imaginatorstudio.com):** https://portfolio-p9cf-8363ql4uq-jatin-shinde-s-projects.vercel.app/. You need to be signed in to Vercel to view it, because project protection covers previews; the custom domain stays public. Verified there: `/` serves v3; `/cv/jatin-shinde-cv.pdf` returns 200 `application/pdf`, inline; `robots.txt` returns 200. A later docs-only commit on the branch makes a newer preview with an identical site.
 **Status:** preview only. Nothing has been promoted to imaginatorstudio.com; that waits for your visual approval.
 
 Rollback copies kept in place:

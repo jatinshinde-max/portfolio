@@ -15,7 +15,7 @@
 - [ ] Give final visual approval.
 
 ## Launch (after approval; Claude can do steps 1–3 on request)
-1. In Vercel, open **portfolio-p9cf → Deployments**. Find the READY deployment for branch `claude/busy-volta-5rtmib` with the v3 commit SHA from the report.
+1. In Vercel, open **portfolio-p9cf → Deployments**. Pick the newest READY deployment for branch `claude/busy-volta-5rtmib` (v3 site commit `8a39840`; a later docs-only commit has an identical site). First v3 preview: `portfolio-p9cf-8363ql4uq-jatin-shinde-s-projects.vercel.app` (`dpl_BnsGi4ourNVyT9BTsP77PC4TguXG`).
 2. **⋯ → Promote to Production.** The domain moves to it immediately.
    - Alternative: merge `claude/busy-volta-5rtmib` into `main`, and the next production build deploys it.
 3. Verify unauthenticated, in a private window, on desktop and phone:
