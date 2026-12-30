@@ -1,0 +1,30 @@
+{
+ "desktop": {
+  "vh": 900,
+  "docScroll": 28044,
+  "afterCommercial": 15744,
+  "afterCommercialScroll": 15744,
+  "sections": {
+   "comfy": 3557,
+   "ai": 3006,
+   "archive": 2506,
+   "about": 3722,
+   "contact": 900,
+   "ending": 1980
+  }
+ },
+ "mobile": {
+  "vh": 844,
+  "docScroll": 25685,
+  "afterCommercial": 17970,
+  "afterCommercialScroll": 17970,
+  "sections": {
+   "comfy": 3813,
+   "ai": 4467,
+   "archive": 2389,
+   "about": 4528,
+   "contact": 844,
+   "ending": 1857
+  }
+ }
+}

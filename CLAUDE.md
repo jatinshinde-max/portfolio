@@ -255,4 +255,13 @@ D:\portfolio\
   Showreel split parallax (video -8%, text -3%, desktop only).
   Scroll-driven accent --accent color shift per content section.
   Committed f65dd1e.
-- [ ] Next: Phase 6 — Audio (AudioManager.js) or Mango Moments
+- [30/12/2026] v3 (jatin-portfolio-final-v3.html), served at / via vercel.json rewrite;
+  old root app kept as index-legacy.html. 01–03 untouched (pixel-verified). 04 ComfyUI lab:
+  3-tab case studies (InfiniteTalk, Salamander Three.js 360° viewer from web GLB copies in
+  /assets/models, MiniMax) + 6 capability groups, no pinned scroll. 05: 3 proprietary
+  production-system case studies (demos labelled simulated). 06: Selected 12 default + all 57.
+  07: Stand button removed, CV-based copy, ?jon=quad candidate. 08: compact contact + Fin.
+  CV at /cv/jatin-shinde-cv.pdf. Scroll after Commercial −45% desktop / −43% mobile.
+  Report: jatin-portfolio-final-v3-report.md, launch: jatin-launch-checklist.md, QA: qa/v3/.
+  imaginatorstudio.com lives on Vercel project portfolio-p9cf (not "portfolio").
+- [ ] Next: approve v3 → promote portfolio-p9cf preview to production

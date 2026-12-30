@@ -1,29 +1,123 @@
 {
   "rewrites": [
-    { "source": "/test-mp4",       "destination": "/test-mp4.html" },
-    { "source": "/test-seq",       "destination": "/test-seq.html" },
-    { "source": "/type-a",         "destination": "/type-a.html" },
-    { "source": "/type-b",         "destination": "/type-b.html" },
-    { "source": "/type-c",         "destination": "/type-c.html" },
-    { "source": "/worlds-test",    "destination": "/worlds-test.html" },
-    { "source": "/worlds-preview", "destination": "/worlds-preview.html" },
-    { "source": "/v5",             "destination": "/v5.html" },
-    { "source": "/v4",             "destination": "/v4.html" },
-    { "source": "/archive",        "destination": "/archive.html" },
-    { "source": "/work/ashfall",   "destination": "/work/ashfall.html" },
-    { "source": "/work/luminara",  "destination": "/work/luminara.html" },
-    { "source": "/work/verdant",   "destination": "/work/verdant.html" },
-    { "source": "/work/helios",    "destination": "/work/helios.html" },
-    { "source": "/work/aurum",     "destination": "/work/aurum.html" }
+    {
+      "source": "/",
+      "destination": "/jatin-portfolio-final-v3.html"
+    },
+    {
+      "source": "/test-mp4",
+      "destination": "/test-mp4.html"
+    },
+    {
+      "source": "/test-seq",
+      "destination": "/test-seq.html"
+    },
+    {
+      "source": "/type-a",
+      "destination": "/type-a.html"
+    },
+    {
+      "source": "/type-b",
+      "destination": "/type-b.html"
+    },
+    {
+      "source": "/type-c",
+      "destination": "/type-c.html"
+    },
+    {
+      "source": "/worlds-test",
+      "destination": "/worlds-test.html"
+    },
+    {
+      "source": "/worlds-preview",
+      "destination": "/worlds-preview.html"
+    },
+    {
+      "source": "/v5",
+      "destination": "/v5.html"
+    },
+    {
+      "source": "/v4",
+      "destination": "/v4.html"
+    },
+    {
+      "source": "/archive",
+      "destination": "/archive.html"
+    },
+    {
+      "source": "/work/ashfall",
+      "destination": "/work/ashfall.html"
+    },
+    {
+      "source": "/work/luminara",
+      "destination": "/work/luminara.html"
+    },
+    {
+      "source": "/work/verdant",
+      "destination": "/work/verdant.html"
+    },
+    {
+      "source": "/work/helios",
+      "destination": "/work/helios.html"
+    },
+    {
+      "source": "/work/aurum",
+      "destination": "/work/aurum.html"
+    }
   ],
   "headers": [
     {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/(.+)\\.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/cv/(.*)",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Jatin-Shinde-CV.pdf\""
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
       "source": "/assets/(.*)",
-      "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/dist/(.*)",
-      "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }
