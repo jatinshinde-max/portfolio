@@ -1,0 +1,50 @@
+{
+ "desktop": {
+  "violations": [],
+  "passes": 26,
+  "incomplete": [
+   "color-contrast:69",
+   "label-content-name-mismatch:2",
+   "video-caption:1"
+  ]
+ },
+ "mobile": {
+  "violations": [],
+  "passes": 27,
+  "incomplete": [
+   "color-contrast:79",
+   "label-content-name-mismatch:2",
+   "video-caption:1"
+  ]
+ },
+ "tabOrderFromLab": [
+  "#lab-t0 «01 · 3DPixal3D / Trellis2Ima» outline=1px rgb(232, 213, 176)",
+  "#lab-p0 «Try againLoad original file » outline=1px rgb(232, 213, 176)",
+  "button. «Pause rotation» outline=1px rgb(232, 213, 176)",
+  "button. «Zoom out» outline=1px rgb(232, 213, 176)",
+  "button. «Zoom in» outline=1px rgb(232, 213, 176)",
+  "button. «Reset view» outline=1px rgb(232, 213, 176)",
+  "button. «Expand» outline=1px rgb(232, 213, 176)",
+  "summary. «Technical details» outline=1px rgb(232, 213, 176)",
+  "summary. «01Image production8» outline=1px rgb(232, 213, 176)",
+  "summary. «02Cinematic video production» outline=1px rgb(232, 213, 176)",
+  "summary. «03Character and performance7» outline=1px rgb(232, 213, 176)",
+  "summary. «04Generative 3D7» outline=1px rgb(232, 213, 176)",
+  "summary. «05Audio and speech4» outline=1px rgb(232, 213, 176)",
+  "summary. «06Technical workflow enginee» outline=1px rgb(232, 213, 176)",
+  "#cs-t0 «01Creative ProductionDesign » outline=1px rgb(232, 213, 176)",
+  "#cs-1 «Creative Production & Design» outline=1px rgb(232, 213, 176)",
+  "#ps-run «Run brief» outline=1px rgb(232, 213, 176)",
+  "button.ps-chan «Instagram» outline=1px rgb(232, 213, 176)",
+  "button.ps-chan «LinkedIn» outline=1px rgb(232, 213, 176)",
+  "button.ps-chan «TikTok» outline=1px rgb(232, 213, 176)",
+  "button.ps-chan «YouTube Desc» outline=1px rgb(232, 213, 176)",
+  "summary. «01Creative intelligence7» outline=1px rgb(232, 213, 176)",
+  "summary. «02Campaign production5» outline=1px rgb(232, 213, 176)",
+  "summary. «03Product visualisation and » outline=1px rgb(232, 213, 176)",
+  "summary. «04Print and layout design10» outline=1px rgb(232, 213, 176)",
+  "summary. «05Production engineering7» outline=1px rgb(232, 213, 176)"
+ ],
+ "endKey": "lab-t2",
+ "detailsOpen": true
+}

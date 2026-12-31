@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/jatin-portfolio-final-v3.1.html"
+      "destination": "/jatin-portfolio-final-v3.2.html"
     },
     {
       "source": "/test-mp4",

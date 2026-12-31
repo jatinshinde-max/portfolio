@@ -1,0 +1,162 @@
+{
+ "checks": {
+  "no WebGL: Salamander shows its fallback, no page errors": {
+   "pass": true,
+   "info": {
+    "sal": {
+     "state": {
+      "state": "nogl",
+      "file": "/assets/models/salamander-4k.glb",
+      "tex": 4096,
+      "bytes": 0,
+      "tris": 0,
+      "textures": 0,
+      "renders": 0,
+      "builds": 0,
+      "disposed": 0,
+      "contextLost": 0,
+      "error": null
+     },
+     "text": "INTERACTIVE 3D NEEDS WEBGL. SHOWING A STILL RENDER.\nDRAG TO ORBIT\nPAUSE ROTATION\n−\n+\nRESET VIEW\nEXPAND"
+    },
+    "errs": []
+   }
+  },
+  "no WebGL: JON shows its fallback": {
+   "pass": true,
+   "info": {
+    "fallbackVisible": true,
+    "text": "3D VIEWER UNAVAILABLE ON THIS DEVICE"
+   }
+  },
+  "desktop: Opening unreachable → real still shown, not black": {
+   "pass": true,
+   "info": {
+    "state": {
+     "mode": "scrub",
+     "src": "Sequence1.mp4",
+     "proven": false,
+     "blocked": false,
+     "error": "code 4",
+     "inView": true,
+     "t": 0,
+     "paused": true,
+     "rate": 1,
+     "plays": 0,
+     "waits": 0,
+     "stalls": 0,
+     "still": true
+    },
+    "luma": 16
+   }
+  },
+  "desktop: Aurum unreachable → Aurum poster shown, not black": {
+   "pass": true,
+   "info": {
+    "poster": true,
+    "err": [
+     0
+    ],
+    "fellBack": [],
+    "luma": 57
+   }
+  },
+  "desktop: Verdant still plays after Aurum failed": {
+   "pass": true,
+   "info": {
+    "cur": 1,
+    "proven": true,
+    "paused": false,
+    "src": "world-03-preview.mp4"
+   }
+  },
+  "desktop: no page errors with media unreachable": {
+   "pass": true,
+   "info": []
+  },
+  "mobile: Opening unreachable → real still shown, not black": {
+   "pass": true,
+   "info": {
+    "state": {
+     "mode": "play",
+     "src": "Sequence1.mp4",
+     "proven": false,
+     "blocked": false,
+     "error": "code 4",
+     "inView": true,
+     "t": 0,
+     "paused": true,
+     "rate": 1,
+     "plays": 8,
+     "waits": 2,
+     "stalls": 0,
+     "still": true
+    },
+    "luma": 27
+   }
+  },
+  "mobile: Aurum unreachable → Aurum poster shown, not black": {
+   "pass": true,
+   "info": {
+    "poster": true,
+    "err": [
+     0
+    ],
+    "fellBack": [
+     0
+    ],
+    "luma": 53
+   }
+  },
+  "mobile: Verdant still plays after Aurum failed": {
+   "pass": true,
+   "info": {
+    "cur": 1,
+    "proven": true,
+    "paused": false,
+    "src": "world-03-portrait.mp4"
+   }
+  },
+  "mobile: no page errors with media unreachable": {
+   "pass": true,
+   "info": []
+  },
+  "slow 3G: Opening still visible before the loader exits, then plays": {
+   "pass": true,
+   "info": {
+    "network": "1.6 Mbps down, 150 ms latency (emulated)",
+    "openingStillMs": 6747,
+    "loaderGoneMs": 6749,
+    "openingPlayingMs": 6751,
+    "aurumPosterMs": 3,
+    "aurumPlayingMs": 13862,
+    "waits": 1,
+    "stalls": 1
+   }
+  },
+  "slow 3G: Aurum plays (no full-download gate)": {
+   "pass": true,
+   "info": {
+    "network": "1.6 Mbps down, 150 ms latency (emulated)",
+    "openingStillMs": 6747,
+    "loaderGoneMs": 6749,
+    "openingPlayingMs": 6751,
+    "aurumPosterMs": 3,
+    "aurumPlayingMs": 13862,
+    "waits": 1,
+    "stalls": 1
+   }
+  }
+ },
+ "slow3g": {
+  "network": "1.6 Mbps down, 150 ms latency (emulated)",
+  "openingStillMs": 6747,
+  "loaderGoneMs": 6749,
+  "openingPlayingMs": 6751,
+  "aurumPosterMs": 3,
+  "aurumPlayingMs": 13862,
+  "waits": 1,
+  "stalls": 1
+ },
+ "fails": []
+}

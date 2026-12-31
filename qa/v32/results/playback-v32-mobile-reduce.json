@@ -1,0 +1,1193 @@
+{
+ "url": "http://127.0.0.1:8770/jatin-portfolio-final-v3.2.html",
+ "dev": "mobile",
+ "flags": [
+  "--reduce"
+ ],
+ "build": "v3.2",
+ "opening": {
+  "loaderMs": 538,
+  "state0": {
+   "mode": "still",
+   "src": "",
+   "proven": false,
+   "blocked": false,
+   "error": "",
+   "inView": true,
+   "t": 0,
+   "paused": true,
+   "rate": 1,
+   "plays": 0,
+   "waits": 0,
+   "stalls": 0,
+   "still": true
+  },
+  "window": {
+   "before": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": ""
+    }
+   ],
+   "after": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": ""
+    }
+   ],
+   "delta": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "rate": 1,
+     "dt": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "dropped": 0,
+     "opacity": 1,
+     "cls": ""
+    }
+   ],
+   "files": [
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-00.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-01.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-02.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-03.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-04.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-05.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-06.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-07.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-08.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-09.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-10.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-11.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-12.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-13.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-14.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-15.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-16.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-17.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-18.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-19.jpg"
+   ]
+  },
+  "state1": {
+   "mode": "still",
+   "src": "",
+   "proven": false,
+   "blocked": false,
+   "error": "",
+   "inView": true,
+   "t": 0,
+   "paused": true,
+   "rate": 1,
+   "plays": 0,
+   "waits": 0,
+   "stalls": 0,
+   "still": true
+  },
+  "afterResume": {
+   "before": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": ""
+    }
+   ],
+   "after": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": ""
+    }
+   ],
+   "delta": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "rate": 1,
+     "dt": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "dropped": 0,
+     "opacity": 1,
+     "cls": ""
+    }
+   ],
+   "files": [
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-00.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-01.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-02.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-03.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-04.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-05.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-06.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-07.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-08.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/open-resume-09.jpg"
+   ]
+  }
+ },
+ "worlds": [
+  {
+   "i": 0,
+   "name": "Aurum",
+   "firstMotionMs": null,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     }
+    ],
+    "files": [
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-00.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-01.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-02.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-03.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-04.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-05.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-06.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-07.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-08.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-09.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-10.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-11.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-12.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-13.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-14.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w0-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 0,
+    "top": 0,
+    "proven": false,
+    "src": "world-05-portrait.mp4",
+    "t": 0,
+    "paused": true,
+    "poster": true,
+    "err": [],
+    "fellBack": []
+   }
+  },
+  {
+   "i": 1,
+   "name": "Verdant",
+   "firstMotionMs": null,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     }
+    ],
+    "files": [
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-00.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-01.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-02.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-03.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-04.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-05.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-06.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-07.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-08.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-09.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-10.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-11.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-12.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-13.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-14.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w1-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 1,
+    "top": 1,
+    "proven": false,
+    "src": "world-03-portrait.mp4",
+    "t": 0,
+    "paused": true,
+    "poster": true,
+    "err": [],
+    "fellBack": []
+   }
+  },
+  {
+   "i": 2,
+   "name": "Ashfall",
+   "firstMotionMs": null,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 2,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 2,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     }
+    ],
+    "files": [
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-00.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-01.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-02.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-03.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-04.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-05.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-06.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-07.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-08.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-09.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-10.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-11.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-12.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-13.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-14.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w2-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 2,
+    "top": 0,
+    "proven": false,
+    "src": "world-01-portrait.mp4",
+    "t": 0,
+    "paused": true,
+    "poster": true,
+    "err": [],
+    "fellBack": []
+   }
+  },
+  {
+   "i": 3,
+   "name": "Luminara",
+   "firstMotionMs": null,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 2,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 2,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 2,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 2,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     }
+    ],
+    "files": [
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-00.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-01.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-02.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-03.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-04.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-05.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-06.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-07.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-08.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-09.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-10.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-11.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-12.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-13.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-14.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w3-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 3,
+    "top": 1,
+    "proven": false,
+    "src": "world-02-portrait.mp4",
+    "t": 0,
+    "paused": true,
+    "poster": true,
+    "err": [],
+    "fellBack": []
+   }
+  },
+  {
+   "i": 4,
+   "name": "Helios",
+   "firstMotionMs": null,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-04-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 3,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 2,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-04-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 3,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 2,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-04-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     }
+    ],
+    "files": [
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-00.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-01.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-02.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-03.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-04.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-05.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-06.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-07.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-08.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-09.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-10.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-11.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-12.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-13.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-14.jpg",
+     "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/w4-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 4,
+    "top": 0,
+    "proven": false,
+    "src": "world-04-portrait.mp4",
+    "t": 0,
+    "paused": true,
+    "poster": true,
+    "err": [],
+    "fellBack": []
+   }
+  }
+ ],
+ "errors": [],
+ "rapid": {
+  "expect": 3,
+  "name": "Luminara",
+  "window": {
+   "before": [
+    {
+     "id": "w-vid-a",
+     "src": "world-02-portrait.mp4",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 4,
+     "frames": 6,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 4,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": "w-vid sel top"
+    },
+    {
+     "id": "w-vid-b",
+     "src": "world-05-portrait.mp4",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 4,
+     "frames": 5,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 4,
+     "opacity": 0,
+     "vis": "visible",
+     "cls": "w-vid"
+    }
+   ],
+   "after": [
+    {
+     "id": "w-vid-a",
+     "src": "world-02-portrait.mp4",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 4,
+     "frames": 6,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 4,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": "w-vid sel top"
+    },
+    {
+     "id": "w-vid-b",
+     "src": "world-05-portrait.mp4",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 4,
+     "frames": 5,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 4,
+     "opacity": 0,
+     "vis": "visible",
+     "cls": "w-vid"
+    }
+   ],
+   "delta": [
+    {
+     "id": "w-vid-a",
+     "src": "world-02-portrait.mp4",
+     "paused": true,
+     "rate": 1,
+     "dt": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "dropped": 0,
+     "opacity": 1,
+     "cls": "w-vid sel top"
+    },
+    {
+     "id": "w-vid-b",
+     "src": "world-05-portrait.mp4",
+     "paused": true,
+     "rate": 1,
+     "dt": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "dropped": 0,
+     "opacity": 0,
+     "cls": "w-vid"
+    }
+   ],
+   "files": [
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-00.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-01.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-02.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-03.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-04.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-05.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-06.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-07.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-08.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-09.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-10.jpg",
+    "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/rapid-11.jpg"
+   ]
+  },
+  "state": {
+   "cur": 3,
+   "top": 0,
+   "proven": false,
+   "blocked": false,
+   "rate": 1,
+   "slotWorld": [
+    3,
+    0
+   ],
+   "src": "world-02-portrait.mp4",
+   "t": 0,
+   "paused": true,
+   "poster": true,
+   "err": [],
+   "fellBack": [],
+   "waits": 0,
+   "stalls": 0,
+   "log": [
+    {
+     "to": "Luminara",
+     "t": 88519,
+     "dipMs": 2,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Aurum",
+     "t": 88369,
+     "dipMs": 3,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Helios",
+     "t": 88219,
+     "dipMs": 3,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Ashfall",
+     "t": 88070,
+     "dipMs": 2,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Luminara",
+     "t": 87918,
+     "dipMs": 2,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Verdant",
+     "t": 87769,
+     "dipMs": 2,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Helios",
+     "t": 73202,
+     "dipMs": 3,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Luminara",
+     "t": 58621,
+     "dipMs": 2,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Ashfall",
+     "t": 44070,
+     "dipMs": 3,
+     "result": "poster (reduced motion)"
+    },
+    {
+     "to": "Verdant",
+     "t": 29521,
+     "dipMs": 2,
+     "result": "poster (reduced motion)"
+    }
+   ]
+  }
+ },
+ "offscreen": [
+  {
+   "id": "w-vid-a",
+   "paused": true
+  },
+  {
+   "id": "w-vid-b",
+   "paused": true
+  }
+ ],
+ "backOnScreen": {
+  "before": [
+   {
+    "id": "w-vid-a",
+    "src": "world-02-portrait.mp4",
+    "paused": true,
+    "t": 0,
+    "rate": 1,
+    "rs": 4,
+    "frames": 6,
+    "waits": 0,
+    "stalls": 0,
+    "errors": 0,
+    "dropped": 0,
+    "total": 4,
+    "opacity": 1,
+    "vis": "visible",
+    "cls": "w-vid sel top"
+   },
+   {
+    "id": "w-vid-b",
+    "src": "world-05-portrait.mp4",
+    "paused": true,
+    "t": 0,
+    "rate": 1,
+    "rs": 4,
+    "frames": 5,
+    "waits": 0,
+    "stalls": 0,
+    "errors": 0,
+    "dropped": 0,
+    "total": 4,
+    "opacity": 0,
+    "vis": "visible",
+    "cls": "w-vid"
+   }
+  ],
+  "after": [
+   {
+    "id": "w-vid-a",
+    "src": "world-02-portrait.mp4",
+    "paused": true,
+    "t": 0,
+    "rate": 1,
+    "rs": 4,
+    "frames": 6,
+    "waits": 0,
+    "stalls": 0,
+    "errors": 0,
+    "dropped": 0,
+    "total": 4,
+    "opacity": 1,
+    "vis": "visible",
+    "cls": "w-vid sel top"
+   },
+   {
+    "id": "w-vid-b",
+    "src": "world-05-portrait.mp4",
+    "paused": true,
+    "t": 0,
+    "rate": 1,
+    "rs": 4,
+    "frames": 5,
+    "waits": 0,
+    "stalls": 0,
+    "errors": 0,
+    "dropped": 0,
+    "total": 4,
+    "opacity": 0,
+    "vis": "visible",
+    "cls": "w-vid"
+   }
+  ],
+  "delta": [
+   {
+    "id": "w-vid-a",
+    "src": "world-02-portrait.mp4",
+    "paused": true,
+    "rate": 1,
+    "dt": 0,
+    "frames": 0,
+    "waits": 0,
+    "stalls": 0,
+    "dropped": 0,
+    "opacity": 1,
+    "cls": "w-vid sel top"
+   },
+   {
+    "id": "w-vid-b",
+    "src": "world-05-portrait.mp4",
+    "paused": true,
+    "rate": 1,
+    "dt": 0,
+    "frames": 0,
+    "waits": 0,
+    "stalls": 0,
+    "dropped": 0,
+    "opacity": 0,
+    "cls": "w-vid"
+   }
+  ],
+  "files": [
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-00.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-01.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-02.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-03.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-04.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-05.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-06.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-07.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-08.jpg",
+   "/tmp/claude-0/s/804914489029/scratchpad/v32/pb/v32-mobile-reduce2/back-09.jpg"
+  ]
+ }
+}
