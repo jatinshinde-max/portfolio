@@ -1,0 +1,432 @@
+{
+ "page": "jatin-portfolio-final-v3.html",
+ "at": "2026-12-31T12:42:04.399Z",
+ "startup-desktop-wifi": {
+  "loaderMs": 2179,
+  "mbFirst12s": 15.64,
+  "mbVideo": 15.27,
+  "mbWorlds": 0.17,
+  "mbGlb": 0,
+  "longTasks": {
+   "n": 2,
+   "mean": 82.5,
+   "p50": 85,
+   "p95": 85,
+   "max": 85
+  },
+  "errs": []
+ },
+ "startup-mobile-4g": {
+  "loaderMs": 4014,
+  "mbFirst12s": 7.36,
+  "mbVideo": 7,
+  "mbWorlds": 0.17,
+  "mbGlb": 0,
+  "longTasks": {
+   "n": 1,
+   "mean": 252,
+   "p50": 252,
+   "p95": 252,
+   "max": 252
+  },
+  "errs": []
+ },
+ "opening-desktop-cpu1x": {
+  "src": "Sequence1.mp4",
+  "w": 1920,
+  "dropped": 21,
+  "decoded": 1150,
+  "mbSeq": 15.27,
+  "phases": {
+   "forward-slow": {
+    "seeks": 0,
+    "seeksWhilePending": 0,
+    "presentedFrames": 206,
+    "lagDuringScroll": {
+     "n": 290,
+     "mean": 0.2,
+     "p50": 0.2,
+     "p95": 0.3,
+     "max": 0.4
+    },
+    "settleMs": 135,
+    "seekMs": {
+     "n": 0
+    },
+    "waiting": 1,
+    "longTasks": {
+     "n": 0
+    }
+   },
+   "backward-slow": {
+    "seeks": 45,
+    "seeksWhilePending": 13,
+    "presentedFrames": 38,
+    "lagDuringScroll": {
+     "n": 298,
+     "mean": 0.2,
+     "p50": 0.2,
+     "p95": 0.4,
+     "max": 0.7
+    },
+    "settleMs": 1,
+    "seekMs": {
+     "n": 32,
+     "mean": 76.7,
+     "p50": 81.8,
+     "p95": 120.7,
+     "max": 121.7
+    },
+    "waiting": 0,
+    "longTasks": {
+     "n": 0
+    }
+   },
+   "forward-fast": {
+    "seeks": 6,
+    "seeksWhilePending": 4,
+    "presentedFrames": 4,
+    "lagDuringScroll": {
+     "n": 24,
+     "mean": 1.3,
+     "p50": 1.3,
+     "p95": 2.7,
+     "max": 2.7
+    },
+    "settleMs": 140,
+    "seekMs": {
+     "n": 2,
+     "mean": 96.6,
+     "p50": 150.4,
+     "p95": 150.4,
+     "max": 150.4
+    },
+    "waiting": 0,
+    "longTasks": {
+     "n": 0
+    }
+   },
+   "backward-fast": {
+    "seeks": 6,
+    "seeksWhilePending": 3,
+    "presentedFrames": 4,
+    "lagDuringScroll": {
+     "n": 25,
+     "mean": 1.6,
+     "p50": 1.3,
+     "p95": 2.7,
+     "max": 4
+    },
+    "settleMs": 5,
+    "seekMs": {
+     "n": 3,
+     "mean": 44.8,
+     "p50": 36.4,
+     "p95": 62.9,
+     "max": 62.9
+    },
+    "waiting": 0,
+    "longTasks": {
+     "n": 0
+    }
+   }
+  },
+  "errs": []
+ },
+ "opening-desktop-cpu4x": {
+  "src": "Sequence1.mp4",
+  "w": 1920,
+  "dropped": 24,
+  "decoded": 1119,
+  "mbSeq": 15.27,
+  "phases": {
+   "forward-slow": {
+    "seeks": 0,
+    "seeksWhilePending": 0,
+    "presentedFrames": 192,
+    "lagDuringScroll": {
+     "n": 276,
+     "mean": 0.2,
+     "p50": 0.2,
+     "p95": 0.3,
+     "max": 0.4
+    },
+    "settleMs": 153,
+    "seekMs": {
+     "n": 0
+    },
+    "waiting": 1,
+    "longTasks": {
+     "n": 0
+    }
+   },
+   "backward-slow": {
+    "seeks": 45,
+    "seeksWhilePending": 18,
+    "presentedFrames": 36,
+    "lagDuringScroll": {
+     "n": 263,
+     "mean": 0.2,
+     "p50": 0.2,
+     "p95": 0.5,
+     "max": 0.5
+    },
+    "settleMs": 4,
+    "seekMs": {
+     "n": 27,
+     "mean": 80.8,
+     "p50": 76.7,
+     "p95": 121.7,
+     "max": 124.4
+    },
+    "waiting": 0,
+    "longTasks": {
+     "n": 0
+    }
+   },
+   "forward-fast": {
+    "seeks": 6,
+    "seeksWhilePending": 3,
+    "presentedFrames": 4,
+    "lagDuringScroll": {
+     "n": 22,
+     "mean": 1.5,
+     "p50": 1.3,
+     "p95": 2.7,
+     "max": 2.7
+    },
+    "settleMs": 115,
+    "seekMs": {
+     "n": 3,
+     "mean": 90.5,
+     "p50": 87.4,
+     "p95": 137.1,
+     "max": 137.1
+    },
+    "waiting": 0,
+    "longTasks": {
+     "n": 0
+    }
+   },
+   "backward-fast": {
+    "seeks": 6,
+    "seeksWhilePending": 3,
+    "presentedFrames": 4,
+    "lagDuringScroll": {
+     "n": 21,
+     "mean": 1.6,
+     "p50": 1.3,
+     "p95": 2.7,
+     "max": 2.7
+    },
+    "settleMs": 47,
+    "seekMs": {
+     "n": 3,
+     "mean": 64.1,
+     "p50": 55.4,
+     "p95": 91.3,
+     "max": 91.3
+    },
+    "waiting": 0,
+    "longTasks": {
+     "n": 0
+    }
+   }
+  },
+  "errs": []
+ },
+ "opening-mobile-4g": {
+  "loaderMs": 3916,
+  "src": "Sequence1.mp4",
+  "w": 1920,
+  "h": 1080,
+  "dropped": 8,
+  "decoded": 62,
+  "seeks": 2,
+  "seeksWhilePending": 1,
+  "waiting": 9,
+  "stalled": 0,
+  "presented": 54,
+  "poster": "",
+  "frozenMsWhilePlaying": 4750,
+  "mbSeq": 4.02,
+  "mbAll": 9.26,
+  "timeline": "0.08@0 0.08@0 0.16@0 0.24@0 0.24@0 0.53@1440 0.7@1440 0.7@1440 1.37@2880 1.65@2880 1.65@2880 1.65@398 1.65@0 1.78@0 1.91@0",
+  "errs": []
+ },
+ "opening-mobile-3g": {
+  "loaderMs": 9168,
+  "src": "Sequence1.mp4",
+  "w": 1920,
+  "h": 1080,
+  "dropped": 4,
+  "decoded": 23,
+  "seeks": 2,
+  "seeksWhilePending": 1,
+  "waiting": 5,
+  "stalled": 0,
+  "presented": 18,
+  "poster": "",
+  "frozenMsWhilePlaying": 6250,
+  "mbSeq": 1.53,
+  "mbAll": 4.58,
+  "timeline": "0.09@0 0.09@0 0.09@0 0.09@0 0.09@0 0.24@1440 0.24@1440 0.24@1440 0.44@2880 0.44@2880 0.44@2880 0.61@570 0.68@570 0.68@570 0.68@570",
+  "errs": []
+ },
+ "worlds-desktop": {
+  "firstName": "Ashfall",
+  "order": [
+   "Ashfall",
+   "Luminara",
+   "Verdant",
+   "Helios",
+   "Aurum"
+  ],
+  "firstFrameMs": 752,
+  "switches": [
+   {
+    "to": 1,
+    "liveMs": 407,
+    "blackMs": 100
+   },
+   {
+    "to": 2,
+    "liveMs": 371,
+    "blackMs": 100
+   },
+   {
+    "to": 3,
+    "liveMs": 370,
+    "blackMs": 50
+   },
+   {
+    "to": 4,
+    "liveMs": 370,
+    "blackMs": 33
+   },
+   {
+    "to": 0,
+    "liveMs": 367,
+    "blackMs": 83
+   }
+  ],
+  "rapid": {
+   "expected": 2,
+   "cur": 0,
+   "live": true,
+   "visible": [
+    false,
+    true
+   ]
+  },
+  "hiddenPaused": true,
+  "resumed": true,
+  "waitingStalled": 4,
+  "videos": [
+   {
+    "src": "world-02-preview.mp4",
+    "w": 1920,
+    "dropped": 0,
+    "decoded": 4
+   },
+   {
+    "src": "world-01-preview.mp4",
+    "w": 1920,
+    "dropped": 0,
+    "decoded": 79
+   }
+  ],
+  "mbWorlds": 112.36,
+  "perUrl": {
+   "world-01/frame_0002.webp": 0.35,
+   "world-previews/world-01-preview.mp4": 42.96,
+   "world-previews/world-02-preview.mp4": 17.84,
+   "world-02/frame_0002.webp": 0.02,
+   "world-previews/world-03-preview.mp4": 11.29,
+   "world-03/frame_0061.webp": 0.1,
+   "world-previews/world-04-preview.mp4": 23.38,
+   "world-04/frame_0004.webp": 0.32,
+   "world-previews/world-05-preview.mp4": 16,
+   "world-05/frame_0002.webp": 0.1
+  },
+  "errs": []
+ },
+ "worlds-mobile": {
+  "firstName": "Ashfall",
+  "order": [
+   "Ashfall",
+   "Luminara",
+   "Verdant",
+   "Helios",
+   "Aurum"
+  ],
+  "firstFrameMs": "timeout",
+  "switches": [
+   {
+    "to": 1,
+    "liveMs": 1096,
+    "blackMs": 633
+   },
+   {
+    "to": 2,
+    "liveMs": 5525,
+    "blackMs": 1917
+   },
+   {
+    "to": 3,
+    "liveMs": "timeout",
+    "blackMs": 3200
+   },
+   {
+    "to": 4,
+    "liveMs": 2621,
+    "blackMs": 1867
+   },
+   {
+    "to": 0,
+    "liveMs": 4689,
+    "blackMs": 1900
+   }
+  ],
+  "rapid": {
+   "expected": 2,
+   "cur": 2,
+   "live": true,
+   "visible": [
+    true,
+    false
+   ]
+  },
+  "hiddenPaused": true,
+  "resumed": true,
+  "waitingStalled": 28,
+  "videos": [
+   {
+    "src": "world-03-preview.mp4",
+    "w": 1920,
+    "dropped": 1,
+    "decoded": 9
+   },
+   {
+    "src": "world-01-preview.mp4",
+    "w": 1920,
+    "dropped": 1,
+    "decoded": 10
+   }
+  ],
+  "mbWorlds": 38.55,
+  "perUrl": {
+   "world-01/frame_0002.webp": 0.35,
+   "world-previews/world-01-preview.mp4": 13.77,
+   "world-previews/world-02-preview.mp4": 2.68,
+   "world-02/frame_0002.webp": 0.02,
+   "world-previews/world-03-preview.mp4": 11.59,
+   "world-03/frame_0061.webp": 0.2,
+   "world-previews/world-04-preview.mp4": 7.01,
+   "world-04/frame_0004.webp": 0.34,
+   "world-previews/world-05-preview.mp4": 2.5,
+   "world-05/frame_0002.webp": 0.1
+  },
+  "errs": []
+ }
+}

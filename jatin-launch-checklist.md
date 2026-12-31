@@ -1,4 +1,4 @@
-# imaginatorstudio.com — Launch Checklist (v3)
+# imaginatorstudio.com — Launch Checklist (v3.1 candidate; v3 kept for rollback)
 
 **Current production (verified 30 Dec 2026)**
 - imaginatorstudio.com is attached to Vercel project **portfolio-p9cf**.
@@ -10,16 +10,18 @@
 ---
 
 ## Before launch (you)
-- [ ] Review the v3 preview on desktop and on your phone (iPhone Safari and/or Android Chrome).
+- [ ] Review the **v3.1** preview on desktop and on your phone (iPhone Safari and/or Android Chrome). Details: `jatin-portfolio-final-v3.1-report.md`.
+- [ ] If v3.1 is rejected, v3 is still available: on the same preview it is at `/jatin-portfolio-final-v3.html`, and switching `/` back is a one-line change in `vercel.json`.
 - [ ] Optional: review `?jon=quad` and decide whether JON_Quad_Rigged replaces the current JON.
 - [ ] Give final visual approval.
 
 ## Launch (after approval; Claude can do steps 1–3 on request)
-1. In Vercel, open **portfolio-p9cf → Deployments**. Pick the newest READY deployment for branch `claude/busy-volta-5rtmib` (v3 site commit `8a39840`; a later docs-only commit has an identical site). First v3 preview: `portfolio-p9cf-8363ql4uq-jatin-shinde-s-projects.vercel.app` (`dpl_BnsGi4ourNVyT9BTsP77PC4TguXG`).
+1. In Vercel, open **portfolio-p9cf → Deployments**. Pick the newest READY deployment for branch `claude/busy-volta-5rtmib` (the v3.1 commit; `/` serves `jatin-portfolio-final-v3.1.html`, and the page source carries `data-build="v3.1"`). v3 preview for comparison: `portfolio-p9cf-8363ql4uq-jatin-shinde-s-projects.vercel.app` (`dpl_BnsGi4ourNVyT9BTsP77PC4TguXG`).
 2. **⋯ → Promote to Production.** The domain moves to it immediately.
    - Alternative: merge `claude/busy-volta-5rtmib` into `main`, and the next production build deploys it.
 3. Verify unauthenticated, in a private window, on desktop and phone:
-   - [ ] `https://imaginatorstudio.com/` loads v3: the Sections 04–08 headings match the preview.
+   - [ ] `https://imaginatorstudio.com/` loads v3.1: Worlds start with Aurum, ComfyUI starts with Trellis, and the page ends with the signature (no "Fin.").
+   - [ ] `https://imaginatorstudio.com/assets/media/opening-1080.mp4` returns 200.
    - [ ] `https://imaginatorstudio.com/cv/jatin-shinde-cv.pdf` opens the CV, and Download CV downloads it.
    - [ ] `https://imaginatorstudio.com/robots.txt`, `/sitemap.xml` and `/assets/v3/og-image.jpg` return 200.
    - [ ] The InfiniteTalk and MiniMax videos play with sound, Salamander loads, and JON greets.
@@ -41,10 +43,13 @@ If you want branded media URLs later:
 
 ## Rollback (any time, takes seconds)
 - Vercel → portfolio-p9cf → Deployments → `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe` (main @ f28c3fc) → **Promote to Production**. Or use **Instant Rollback** on the production deployment.
-- All previous preview URLs stay live, e.g. the v2 preview `portfolio-ngxie2w9p-jatin-shinde-s-projects.vercel.app`.
-- In the repo, v2 (`jatin-portfolio-final-v2.html`) and the old root app (`index-legacy.html`) are untouched.
+- All previous preview URLs stay live: the v3 preview `portfolio-p9cf-8363ql4uq-jatin-shinde-s-projects.vercel.app` and the v2 preview `portfolio-ngxie2w9p-jatin-shinde-s-projects.vercel.app`.
+- In the repo, v3 (`jatin-portfolio-final-v3.html`), v2 (`jatin-portfolio-final-v2.html`) and the old root app (`index-legacy.html`) are untouched.
 
 ## Post-launch (not blockers)
+- Full-rate Worlds: supply the complete JPEG sequences or new UE5 25/30 fps exports (see section 5 of the v3.1 report).
+- Optional: move `/assets/media/` (53 MB) to R2 at `portfolio-frames/web/v31/`.
+- Section 03 contrast and accessible-name findings, if you want them fixed.
 - Captions for the InfiniteTalk video, which needs a transcript.
 - A real-device pass on Safari and Firefox, plus a screen reader check.
 - JON_Quad_Rigged switch, if approved.

@@ -1,0 +1,120 @@
+{
+ "desktop": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 16,
+    "nodes": [
+     ".cm-top-r > .lbl:nth-child(2) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "#cm-specs > dt:nth-child(1) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 7.7pt (10.24px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "#cm-specs > dt:nth-child(3) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 7.7pt (10.24px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "#cm-specs > dt:nth-child(5) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 7.7pt (10.24px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "#cm-specs > dt:nth-child(7) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 7.7pt (10.24px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"01 Chocolate Bar\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"03 Facewash\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"04 Pepsi\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"05 Serum\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"06 Shoe\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"07 Smart Watch\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"08 911 Commercial\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"09 Moisturizer & Cleanser\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"10 RR Ad\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"11 Commercial Reel\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     ".lbl:nth-child(3) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "n": 4,
+    "nodes": [
+     ".hud-mark ::   Text inside the element is not included in the accessible name",
+     "button[aria-label=\"Screen film 01: Chocolate Bar\"] ::   Text inside the element is not included in the accessible name",
+     ".focus ::   Text inside the element is not included in the accessible name",
+     "button[aria-label=\"Screen film 03: Facewash\"] ::   Text inside the element is not included in the accessible name"
+    ]
+   }
+  ],
+  "passes": 26,
+  "incomplete": [
+   "color-contrast:69",
+   "label-content-name-mismatch:2",
+   "video-caption:1"
+  ]
+ },
+ "mobile": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "n": 15,
+    "nodes": [
+     "#cm-specs > dt:nth-child(1) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 7.7pt (10.24px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "#cm-specs > dt:nth-child(3) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 7.7pt (10.24px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "#cm-specs > dt:nth-child(5) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 7.7pt (10.24px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "#cm-specs > dt:nth-child(7) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 7.7pt (10.24px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"02 Earbuds\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"03 Facewash\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"04 Pepsi\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"05 Serum\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"06 Shoe\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"07 Smart Watch\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"08 911 Commercial\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"09 Moisturizer & Cleanser\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"10 RR Ad\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "button[aria-label=\"11 Commercial Reel\"] > span ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 6.6pt (8.8px), font weight: normal). Expected contrast ratio of 4.5:1",
+     ".lbl:nth-child(3) ::   Element has insufficient color contrast of 2 (foreground color: #424146, background color: #06050c, font size: 8.2pt (10.88px), font weight: normal). Expected contrast ratio of 4.5:1"
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "n": 1,
+    "nodes": [
+     ".focus ::   Text inside the element is not included in the accessible name"
+    ]
+   }
+  ],
+  "passes": 27,
+  "incomplete": [
+   "color-contrast:79",
+   "label-content-name-mismatch:2",
+   "video-caption:1"
+  ]
+ },
+ "tabOrderFromLab": [
+  "#lab-t0 \u00ab01 \u00b7 3DPixal3D / Trellis2Ima\u00bb outline=1px rgb(232, 213, 176)",
+  "#lab-p0 \u00abTry againLoad original file \u00bb outline=1px rgb(232, 213, 176)",
+  "button. \u00abPause rotation\u00bb outline=1px rgb(232, 213, 176)",
+  "button. \u00abZoom out\u00bb outline=1px rgb(232, 213, 176)",
+  "button. \u00abZoom in\u00bb outline=1px rgb(232, 213, 176)",
+  "button. \u00abReset view\u00bb outline=1px rgb(232, 213, 176)",
+  "button. \u00abExpand\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00abTechnical details\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab01Image production8\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab02Cinematic video production\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab03Character and performance7\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab04Generative 3D7\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab05Audio and speech4\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab06Technical workflow enginee\u00bb outline=1px rgb(232, 213, 176)",
+  "#cs-t0 \u00ab01Creative ProductionDesign \u00bb outline=1px rgb(232, 213, 176)",
+  "#cs-1 \u00abCreative Production & Design\u00bb outline=1px rgb(232, 213, 176)",
+  "#ps-run \u00abRun brief\u00bb outline=1px rgb(232, 213, 176)",
+  "button.ps-chan \u00abInstagram\u00bb outline=1px rgb(232, 213, 176)",
+  "button.ps-chan \u00abLinkedIn\u00bb outline=1px rgb(232, 213, 176)",
+  "button.ps-chan \u00abTikTok\u00bb outline=1px rgb(232, 213, 176)",
+  "button.ps-chan \u00abYouTube Desc\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab01Creative intelligence7\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab02Campaign production5\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab03Product visualisation and \u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab04Print and layout design10\u00bb outline=1px rgb(232, 213, 176)",
+  "summary. \u00ab05Production engineering7\u00bb outline=1px rgb(232, 213, 176)"
+ ],
+ "endKey": "lab-t2",
+ "detailsOpen": true
+}

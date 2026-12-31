@@ -1,0 +1,117 @@
+{
+ "noWebGL": {
+  "sal": {
+   "state": "nogl",
+   "file": "/assets/models/salamander-4k.glb",
+   "tex": 4096,
+   "bytes": 0,
+   "tris": 0,
+   "textures": 0,
+   "renders": 0,
+   "builds": 0,
+   "disposed": 0,
+   "contextLost": 0,
+   "error": null
+  },
+  "fallbackText": "INTERACTIVE 3D NEEDS WEBGL. SHOWING A STILL RENDER.\nDRAG TO ORBIT\nPAUSE ROTATION\n−\n+\nRESET VIEW\nEXPAND",
+  "pageErrors": []
+ },
+ "blocked-desktop": {
+  "opening": {
+   "s": {
+    "mode": "scrub",
+    "src": "opening-1080.mp4",
+    "ready": false,
+    "started": false,
+    "ended": false,
+    "inView": true,
+    "seeks": 0,
+    "coalesced": 0,
+    "waits": 0,
+    "t": 0,
+    "paused": true,
+    "blocked": false,
+    "error": true
+   },
+   "poster": "opening-poster.webp",
+   "hasSrc": false
+  },
+  "aurum": {
+   "err": [
+    0
+   ],
+   "live": false,
+   "posterShown": [
+    "world-05/frame_0002.webp"
+   ],
+   "log": [
+    {
+     "to": "Aurum",
+     "t": 4481,
+     "dipMs": 0,
+     "readyMs": false
+    }
+   ]
+  },
+  "thenVerdant": {
+   "cur": 1,
+   "live": true,
+   "src": "world-03-preview.mp4#t=9.60"
+  },
+  "pageErrors": []
+ },
+ "blocked-mobile": {
+  "opening": {
+   "s": {
+    "mode": "play",
+    "src": "opening-portrait.mp4",
+    "ready": false,
+    "started": false,
+    "ended": false,
+    "inView": true,
+    "seeks": 0,
+    "coalesced": 0,
+    "waits": 0,
+    "t": 0,
+    "paused": true,
+    "blocked": false,
+    "error": true
+   },
+   "poster": "opening-poster-portrait.webp",
+   "hasSrc": false
+  },
+  "aurum": {
+   "err": [
+    0
+   ],
+   "live": false,
+   "posterShown": [
+    "world-05/frame_0002.webp"
+   ],
+   "log": [
+    {
+     "to": "Aurum",
+     "t": 4436,
+     "dipMs": 1,
+     "readyMs": false
+    }
+   ]
+  },
+  "thenVerdant": {
+   "cur": 1,
+   "live": true,
+   "src": "world-03-portrait.mp4#t=9.60"
+  },
+  "pageErrors": []
+ },
+ "3g-cold": {
+  "loaderMs": 7379,
+  "aurumLiveMs": 6564,
+  "opening": "play"
+ },
+ "3g-warm": {
+  "loaderMs": 3065,
+  "aurumLiveMs": 6065,
+  "opening": "play"
+ }
+}

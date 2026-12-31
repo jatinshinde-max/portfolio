@@ -264,4 +264,14 @@ D:\portfolio\
   CV at /cv/jatin-shinde-cv.pdf. Scroll after Commercial −45% desktop / −43% mobile.
   Report: jatin-portfolio-final-v3-report.md, launch: jatin-launch-checklist.md, QA: qa/v3/.
   imaginatorstudio.com lives on Vercel project portfolio-p9cf (not "portfolio").
-- [ ] Next: approve v3 → promote portfolio-p9cf preview to production
+- [31/12/2026] v3.1 (jatin-portfolio-final-v3.1.html, built by tools/v31/build.py from v3), now served at /.
+  v3 kept as rollback.
+  - Worlds order: Aurum, Verdant, Ashfall, Luminara, Helios (R2 names unchanged).
+  - ComfyUI order: Trellis (default), MiniMax, InfiniteTalk. The GLB loads only at Section 04.
+  - "Fin." replaced by a signature line and "Return to the beginning". Skip buttons in 02 and 03. HUD scrim.
+  - Opening: new derivatives in /assets/media (1080 GOP6 desktop scrub with one seek in flight;
+    608x1080 portrait / 720p buffered playback on phones; posters).
+  - Worlds: portrait 608x1080 crops for phones, latest-selection-wins queue, poster fallback.
+    Still genuine 6.25 fps; needs full-rate frames for more.
+  - Report: jatin-portfolio-final-v3.1-report.md. QA: qa/v31/.
+- [ ] Next: approve v3.1 → promote portfolio-p9cf preview to production
