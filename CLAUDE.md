@@ -274,4 +274,14 @@ D:\portfolio\
   - Worlds: portrait 608x1080 crops for phones, latest-selection-wins queue, poster fallback.
     Still genuine 6.25 fps; needs full-rate frames for more.
   - Report: jatin-portfolio-final-v3.1-report.md. QA: qa/v31/.
-- [ ] Next: approve v3.1 → promote portfolio-p9cf preview to production
+- [31/12/2026] v3.2 (jatin-portfolio-final-v3.2.html, built by tools/v32/build.py from v3.1), now served at /.
+  v3.1 rejected (iPhone Opening black, Worlds paused); v3.1 and v3 kept.
+  - Desktop (mouse/trackpad) Opening: v3 scrub controller and R2 Sequence1.mp4 restored.
+  - Touch devices: muted inline playback (jsDelivr derivatives pinned to 6af3b14, R2 fallback), a real still
+    image until frames are proven, tap-to-play, resume after background/rotation, still-only reduced motion.
+  - Worlds: selected video never paused, playback proven by advancing frames, poster until then, rate 1.
+    Posters in assets/media/v32 (Luminara uses frame 53). Source cadence is 6.25 fps (every 4th frame of
+    25 fps); smooth motion needs full-rate frames (report, section 4).
+  - Section 03 a11y: axe 0 violations. QA (Chromium only, no real devices): qa/v32/.
+  - Report: jatin-portfolio-final-v3.2-report.md. Preview dpl_7ZivDit7paCGPvGufJAibotocG8i.
+- [ ] Next: Jatin tests v3.2 on iPhone → approve → promote portfolio-p9cf preview to production

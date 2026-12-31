@@ -1,4 +1,4 @@
-# imaginatorstudio.com — Launch Checklist (v3.1 candidate; v3 kept for rollback)
+# imaginatorstudio.com — Launch Checklist (v3.2 candidate; v3.1 and v3 kept)
 
 **Current production (verified 30 Dec 2026)**
 - imaginatorstudio.com is attached to Vercel project **portfolio-p9cf**.
@@ -10,18 +10,22 @@
 ---
 
 ## Before launch (you)
-- [ ] Review the **v3.1** preview on desktop and on your phone (iPhone Safari and/or Android Chrome). Details: `jatin-portfolio-final-v3.1-report.md`.
-- [ ] If v3.1 is rejected, v3 is still available: on the same preview it is at `/jatin-portfolio-final-v3.html`, and switching `/` back is a one-line change in `vercel.json`.
+- [ ] Review the **v3.2** preview on your iPhone and on desktop, using the 7-step check in section 7 of `jatin-portfolio-final-v3.2-report.md`. v3.1 is rejected; v3.2 replaces it.
+  Preview: `portfolio-p9cf-dt8zeppv2-jatin-shinde-s-projects.vercel.app` (`dpl_7ZivDit7paCGPvGufJAibotocG8i`).
+- [ ] The automated QA ran in headless Chromium only. Your iPhone check is the deciding test.
+- [ ] v3.1 and v3 are still on the same preview, at `/jatin-portfolio-final-v3.1.html` and `/jatin-portfolio-final-v3.html`. Switching `/` is a one-line change in `vercel.json`.
 - [ ] Optional: review `?jon=quad` and decide whether JON_Quad_Rigged replaces the current JON.
+- [ ] Optional, for smooth Worlds: supply full-rate frames (report, section 4).
 - [ ] Give final visual approval.
 
 ## Launch (after approval; Claude can do steps 1–3 on request)
-1. In Vercel, open **portfolio-p9cf → Deployments**. Pick the newest READY deployment for branch `claude/busy-volta-5rtmib` (the v3.1 commit; `/` serves `jatin-portfolio-final-v3.1.html`, and the page source carries `data-build="v3.1"`). v3 preview for comparison: `portfolio-p9cf-8363ql4uq-jatin-shinde-s-projects.vercel.app` (`dpl_BnsGi4ourNVyT9BTsP77PC4TguXG`).
+1. In Vercel, open **portfolio-p9cf → Deployments**. Pick the newest READY deployment for branch `claude/busy-volta-5rtmib` (the v3.2 commit; `/` serves `jatin-portfolio-final-v3.2.html`, and the page source carries `data-build="v3.2"`). v3 preview for comparison: `portfolio-p9cf-8363ql4uq-jatin-shinde-s-projects.vercel.app` (`dpl_BnsGi4ourNVyT9BTsP77PC4TguXG`).
 2. **⋯ → Promote to Production.** The domain moves to it immediately.
    - Alternative: merge `claude/busy-volta-5rtmib` into `main`, and the next production build deploys it.
 3. Verify unauthenticated, in a private window, on desktop and phone:
-   - [ ] `https://imaginatorstudio.com/` loads v3.1: Worlds start with Aurum, ComfyUI starts with Trellis, and the page ends with the signature (no "Fin.").
-   - [ ] `https://imaginatorstudio.com/assets/media/opening-1080.mp4` returns 200.
+   - [ ] `https://imaginatorstudio.com/` loads v3.2: Worlds start with Aurum, ComfyUI starts with Trellis, and the page ends with the signature.
+   - [ ] On the phone, the Opening image shows immediately and the film plays; all five Worlds play when tapped.
+   - [ ] `https://imaginatorstudio.com/assets/media/v32/world-05-poster.webp` returns 200.
    - [ ] `https://imaginatorstudio.com/cv/jatin-shinde-cv.pdf` opens the CV, and Download CV downloads it.
    - [ ] `https://imaginatorstudio.com/robots.txt`, `/sitemap.xml` and `/assets/v3/og-image.jpg` return 200.
    - [ ] The InfiniteTalk and MiniMax videos play with sound, Salamander loads, and JON greets.
@@ -47,10 +51,9 @@ If you want branded media URLs later:
 - In the repo, v3 (`jatin-portfolio-final-v3.html`), v2 (`jatin-portfolio-final-v2.html`) and the old root app (`index-legacy.html`) are untouched.
 
 ## Post-launch (not blockers)
-- Full-rate Worlds: supply the complete JPEG sequences or new UE5 25/30 fps exports (see section 5 of the v3.1 report).
-- Optional: move `/assets/media/` (53 MB) to R2 at `portfolio-frames/web/v31/`.
-- Section 03 contrast and accessible-name findings, if you want them fixed.
+- Full-rate Worlds: supply the complete JPEG sequences or new UE5 25 fps exports (see section 4 of the v3.2 report).
+- Optional: move the phone derivatives in `/assets/media/` to R2 (currently served by jsDelivr, pinned to commit `6af3b14`; keep that commit reachable).
 - Captions for the InfiniteTalk video, which needs a transcript.
-- A real-device pass on Safari and Firefox, plus a screen reader check.
+- A real-device pass on iPhone Safari and Android Chrome (required before launch), plus Firefox and a screen reader check.
 - JON_Quad_Rigged switch, if approved.
 - Optional: assets subdomain.
