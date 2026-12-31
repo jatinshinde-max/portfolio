@@ -1,5 +1,7 @@
 # Jatin Shinde portfolio: v3.1 report
 
+**Preview:** https://portfolio-p9cf-9beip94as-jatin-shinde-s-projects.vercel.app/ (`dpl_6fwfXj479965ytAmLsmYyW4Udy5T`, commit `6af3b14`, branch `claude/busy-volta-5rtmib`). It is behind Vercel sign-in like the earlier previews. Checked live: `/` returns 200 with `data-build="v3.1"`, `/assets/media/*` return 200, and `/jatin-portfolio-final-v3.html` still serves v3.
+
 **Status:** v3.1 is a separate review candidate. It has **not** been promoted to imaginatorstudio.com.
 
 v3 (`jatin-portfolio-final-v3.html`) is unchanged and remains the rollback. v2 and `index-legacy.html` are also unchanged.
