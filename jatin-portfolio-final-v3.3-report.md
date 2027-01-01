@@ -2,7 +2,15 @@
 
 ## 0. Preview
 
-PREVIEW_BLOCK
+- **Launch candidate:** `dpl_9R5f6Caap5yfFXws5FzwLBGrpaMg`, `portfolio-p9cf-7q4mdnm2e-jatin-shinde-s-projects.vercel.app`, built from commit `f442391` on branch `claude/busy-volta-5rtmib`.
+  - Later deployments on this branch change only documentation and QA files; the site files are identical.
+- **Protection.** It is protected by Vercel Authentication like every preview; project and production protection were not changed. A temporary share link (valid 23 hours) is given in the chat, not in this public repository.
+- **Not promoted.** imaginatorstudio.com still serves `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe`.
+- **Verified on the deployment:**
+  - `/` serves this build, identical to the committed file apart from Vercel's preview-only feedback script.
+  - `/robots.txt` returns 200.
+  - `/cv/jatin-shinde-cv.pdf` lands on the International CV (200, `application/pdf`, 94,943 bytes).
+- **Comparison URLs:** add `?motion=original` to see the v3.2 cadence in the same build; `/jatin-portfolio-final-v3.2.html` is v3.2 itself.
 
 Build: `jatin-portfolio-final-v3.3.html`, made by `tools/v33/build.py` from v3.2. It is served at `/` on the preview and is **not promoted**. v3.2, v3.1 and v3 stay in the repository unchanged as rollback targets.
 

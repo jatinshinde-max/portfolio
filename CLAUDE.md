@@ -284,4 +284,16 @@ D:\portfolio\
     25 fps); smooth motion needs full-rate frames (report, section 4).
   - Section 03 a11y: axe 0 violations. QA (Chromium only, no real devices): qa/v32/.
   - Report: jatin-portfolio-final-v3.2-report.md. Preview dpl_7ZivDit7paCGPvGufJAibotocG8i.
-- [ ] Next: Jatin tests v3.2 on iPhone → approve → promote portfolio-p9cf preview to production
+- [01/01/2027] v3.3 (jatin-portfolio-final-v3.3.html, built by tools/v33/build.py from v3.2), now served at / on the preview.
+  v3.2, v3.1 and v3 kept.
+  - All five Worlds at 25 fps by offline RIFE v4.6 interpolation. Rendered frames untouched; durations unchanged.
+  - Ashfall deer pass (0.64 s) held at rendered frames to avoid ghosting.
+  - Files in assets/media/v33 (1080 / light 720 / 608x1080 portrait), served by jsDelivr @536c4bd; Aurum and Helios 1080 same-origin.
+  - ?motion=original shows the old cadence; per-World default in tools/v33/smooth-default.json.
+  - Crossfade World transitions (no black dip). Nav label contrast raised.
+  - CVs: International (primary, /cv/Jatin_Shinde_International_CV.pdf) and Creative (/cv/creative/Jatin-Shinde-CV.pdf),
+    both R2 rewrites; the old /cv/jatin-shinde-cv.pdf redirects to International.
+  - QA in Chromium, Firefox and WebKit (Linux, headless, no devices): qa/v33/.
+  - Report: jatin-portfolio-final-v3.3-report.md. Candidate dpl_9R5f6Caap5yfFXws5FzwLBGrpaMg.
+  - Native 25 fps frames needed to replace interpolation: 1500/496/444/664/716 (world-05/03/01/02/04).
+- [ ] Next: Jatin tests v3.3 on iPhone and desktop → approve → promote dpl_9R5f6Caap5yfFXws5FzwLBGrpaMg to production
