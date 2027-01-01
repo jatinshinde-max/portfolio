@@ -1,6 +1,8 @@
 # Jatin Shinde portfolio, v3.3 report
 
-> **Draft, in progress.** Sections 1–2 (motion and media) and the regression summary are added when all five Worlds are rendered and measured.
+## 0. Preview
+
+PREVIEW_BLOCK
 
 Build: `jatin-portfolio-final-v3.3.html`, made by `tools/v33/build.py` from v3.2. It is served at `/` on the preview and is **not promoted**. v3.2, v3.1 and v3 stay in the repository unchanged as rollback targets.
 
@@ -46,7 +48,7 @@ None were available to me.
 | Verdant | 2,945 s | 0.81 / 0.72 | dragon wingbeat (frames 143–168), campfire, foliage | **25 fps, judge for yourself.** The wingbeat is softer than the rendered frames, smeared but not doubled. `?motion=original` shows the old cadence |
 | Ashfall | 2,516 s | 0.83 / 0.75 | river and reflections, flowers and grass, the deer passing the camera | **25 fps, with one repair.** Water and foliage are coherent. The deer was ghosted (below) |
 | Luminara | 4,093 s | 0.89 / 0.82 | torches and flames, fast rock-wall pass, statue with bow, ferns | **25 fps.** No ghosting; the flames stay solid and the bowstring stays one line |
-| Helios | HELIOS_TIME | HELIOS_DETAIL | HELIOS_INSPECTED | HELIOS_VERDICT |
+| Helios | 4,539 s | 0.93 / 0.89 | trees and leaves against the sky, fastest camera move (13.9–14.3 s), ferns, the defocused fern right in front of the lens | **25 fps.** No ghosting. The front fern is semi-transparent in the rendered frames too (depth of field); the in-betweens move it as one shape |
 
 **Ashfall deer repair.**
 - At 1.3–2.0 s the deer passes very close to the camera. RIFE made it semi-transparent, with the trees showing through its body. That is exactly the ghosting the brief rules out (`qa/v33/compare/ashfall-deer-ghosting-before-repair.jpg`).
@@ -59,7 +61,7 @@ None were available to me.
 - `verdant-current-vs-interpolated.mp4`
 - `ashfall-current-vs-interpolated.mp4`
 - `luminara-current-vs-interpolated.mp4`
-- HELIOS_CLIP
+- `helios-current-vs-interpolated.mp4`
 - Plus 100% crops of every shot named above.
 
 ### Native renders that would replace interpolation
@@ -86,7 +88,7 @@ The ideal source is the same UE5 cameras rendered at 25 fps, 1920×1080, as JPEG
 | Verdant | 14.7 MB | 5.9 MB | 4.6 MB |
 | Ashfall | 18.4 MB | 5.8 MB | 6.4 MB |
 | Luminara | 15.2 MB | 4.7 MB | 4.8 MB |
-| Helios | HELIOS_1080 | HELIOS_720 | HELIOS_PORTRAIT |
+| Helios | 28.1 MB | 8.8 MB | 8.4 MB |
 
 - For reference, the current R2 masters (6.25 fps, 1920×1080) are 57.1 / 11.8 / 23.0 / 14.6 / 27.0 MB in the order above (133.6 MB in all). The 25 fps desktop films are about the same size: four times the frames, but the in-betweens compress well. Aurum is the long one (60 s), hence its size.
 - **Which file.**
@@ -100,8 +102,12 @@ The ideal source is the same UE5 cameras rendered at 25 fps, 1920×1080, as JPEG
   - Nothing is preloaded with Data Saver on or on a 2G connection.
   - Leaving the section pauses everything and cancels a pending preload. All five are never loaded together.
   - Posters are the v3.2 posters (`assets/media/v32/`, 31–331 KB WebP frames). The 28 MB and 107 MB WebPs are not used anywhere.
-- **Seeking and byte ranges.** Range requests return `206 Partial Content` with `Accept-Ranges: bytes` (HOSTING_CHECK).
-- **Hosting.** HOSTING_NOTE
+- **Seeking and byte ranges.** Range requests return `206 Partial Content` with `Accept-Ranges: bytes` on both routes, jsDelivr (checked on three files) and the Vercel origin (local range server in QA; the preview serves static files with `Accept-Ranges: bytes`). One keyframe per second means a seek decodes at most 24 frames.
+- **Hosting.**
+  - 13 of the 15 files are served by jsDelivr, pinned to commit `536c4bd` of the public repository: `Access-Control-Allow-Origin: *`, cached for 7 days. This is the same arrangement as v3.2's phone Opening files.
+  - jsDelivr's limit is 20 MB per file, so the two largest desktop films (Aurum 57.9 MB, Helios 28.1 MB) are served by Vercel from `/assets/media/v33/`.
+  - The phone variants all come from jsDelivr, so a phone never depends on the preview's login cookie for media.
+  - If any World file fails, the controller falls back to that World's R2 master (6.25 fps), then to its poster. It never shows black.
 - **R2.** Originals untouched. Moving the v3.3 films to R2 is optional (steps in `qa/v33/media.md`).
 
 
@@ -175,4 +181,102 @@ Screenshots: `qa/v33/results/nav-v3.2/`, `nav-v3.3/`.
 
 **Still open.** Inactive labels over bright sky on phones remain below 3:1. Going further means darkening more of the artwork's sky, or making inactive labels nearly as bright as the active one, which loses the "current World" cue. That is a design decision for you, so I stopped here.
 
-<!-- REGRESSION -->
+## 6. Regression, performance and per-browser QA
+
+**No physical phone, tablet or Mac was used.** Everything below ran in this cloud container:
+- Chromium (Playwright build), Firefox 155 and WebKit 26.6 (Playwright's Linux builds), all headless.
+- Phone sizes are emulated: 390×844 portrait and 844×390 landscape, with touch.
+- No GPU, so video is decoded in software and WebGL is software-rendered (Chromium) or unavailable (Firefox).
+- Linux WebKit uses GStreamer for media, not the AVFoundation stack of Safari on iPhone and Mac.
+
+Treat these results as strong evidence that the code is right, not as proof of how your iPhone behaves.
+
+### Worlds playback: frames actually presented
+
+Distinct frames presented per second of media, over 4 s of each World (`qa/v33/cadence.cjs`, counted with `requestVideoFrameCallback`). 25 is full rate; v3.2's Verdant measured 6.46 the same way. Waits are `waiting` events, the browser running out of data. Chromium figures are with warm jsDelivr and Vercel caches; the cold first pass is in the note below.
+
+| Browser | Device | Aurum | Verdant | Ashfall | Luminara | Helios | Waits | Dropped |
+|---|---|---|---|---|---|---|---|---|
+| Chromium | desktop 1080 | 24.5 | 25.0 | 24.8 | 24.0 | 21.8 | 0 | 2–9 % |
+| Chromium | phone portrait | 25.3 | 25.3 | 25.3 | 24.5 | 25.3 | 0 | 0 |
+| Chromium | phone landscape 720 | 25.3 | 25.3 | 24.8 | 24.5 | 25.3 | 0 | 0 |
+| Firefox | desktop 1080 | 11.9 | 12.1 | 11.7 | 12.1 | 12.0 | 0 | 29–37 % |
+| Firefox | phone portrait | 21.8 | 22.7 | 22.0 | 22.2 | 22.0 | 0 | 0 |
+| Firefox | phone landscape 720 | 22.2 | 22.0 | 22.5 | 21.2 | 22.7 | 0 | 0 |
+| WebKit | all three | see note | | | | | 0 | 0 |
+
+- **Cold first load (Chromium).** On the very first request after the films were committed, jsDelivr had to fetch each file from GitHub. Time from selecting a World to proven motion was 0.3–4.3 s; the poster covered that gap. With warm caches it was 0.01–0.27 s on desktop and 0.27–1.8 s on phones.
+- **Firefox desktop at about 12** is this container's software decoder running out of CPU at 1920×1080: 29–37 % of frames were dropped, and the browser never ran out of data. At 720p and in portrait the same Firefox presents 21–23 frames per second with none dropped. Desktop Firefox with hardware decoding is not expected to show this, but I could not measure it.
+- **WebKit.** The frame callback is unreliable in this build, and position resets make the media clock jump back. The ratio therefore swings from 2.7 to 2,525 while the video decodes normally. The decoder's own counter (`totalVideoFrames`) shows Verdant 720 decoding 25 frames per second, and the controller's state was correct: selected World on top at full opacity, previous World paused and released. I do not count WebKit's cadence numbers as evidence either way.
+
+### Transitions
+Measured again on the final build. Darkest moment relative to the darker World, 1.0 = no dip:
+
+| | A→V | V→As | As→L | L→H | H→A | Rapid triple selection |
+|---|---|---|---|---|---|---|
+| Desktop | 1.03 | 0.82 | 0.71 | 1.22 | 0.88 | Luminara shown and playing |
+| Phone | 1.01 | 0.90 | 0.68 | 1.17 | 0.85 | Luminara shown and playing |
+| Reduced motion | 1.76 | 1.00 | 1.05 | 1.57 | 1.00 | poster, no video (by design) |
+
+The 0.68–0.71 on Ashfall→Luminara is Luminara's own near-black corridor at the start of its film (luma about 10 against 15 a few seconds later), not a dip.
+
+### Opening (unchanged controller, checked again)
+- **Desktop scrub.** The wheel moved through the whole Opening forwards, then in reverse.
+  - Once scrolling stopped, the video sat within 0.03 s of its target forwards and exactly on target in reverse.
+  - Sequence1.mp4 from R2, as in v3. No waits.
+- **Fast scroll.** 40 large wheel steps down through the whole page, then back up to the top: no page errors. At the top the Opening shows its first frame in scrub mode, not black (luma 15.8).
+- **Phones.**
+  - The Opening plays the light derivative: 172 frames in 5.7 s portrait, 171 landscape, no waits.
+  - After a simulated background and return (visibility hidden, then shown), it resumed: 86 frames in 2.85 s.
+  - With autoplay blocked, the Opening shows its frame with the play button, never black.
+- **Rotation.** Portrait → landscape switched the Opening from the portrait file to the 720 file, and it kept playing (luma 16.9, not black).
+- **Reduced motion.** The Opening is a still image, the Worlds show posters, and nothing autoplays.
+- **Off-screen.** Both World videos and the Opening pause when scrolled away, and resume on return.
+
+### Sections 00–08
+
+| Suite | Chromium desktop | Chromium phone | Firefox desktop | Firefox phone | WebKit desktop | WebKit phone |
+|---|---|---|---|---|---|---|
+| Sections 02–08 (`sections.cjs`: 14 Before/After comparisons by drag and keys, all 11 Commercial films, Private AI demo, Archive filters, JON, contact, LinkedIn, CV links, exact CV bytes and filenames, footer) | 26/26 | 26/26 | 25/26 | 25/26 | 25/26 | 25/26 |
+| Journeys (`interact.cjs`: load order, Opening, Worlds order and switching, skip buttons, no snap-back, ComfyUI tabs and Salamander load/release, Index → Archive, signature, Return to the beginning) | 21/21 | 20/20 (portrait), 20/20 (landscape) | | | | |
+| Reduced motion journey | 22/22 | | | | | |
+
+The failures are environment-specific:
+- **Firefox: "JON renders".** Firefox in this container cannot create a WebGL context ("Exhausted GL driver options"). JON shows its designed fallback, "3D viewer unavailable on this device". JON renders in Chromium.
+- **WebKit: Pepsi and 911 Commercial.** Both films play, but at about 2.5 s Linux WebKit's media position jumps back to the start with no seek event. The page never seeks these videos.
+  - It happens only to the two largest files (Pepsi 10.2 MB at 1080p; 911 Commercial 113 MB for 20 s). The other nine films and Chromium are unaffected.
+  - I believe it is a GStreamer quirk. **Please check these two on your iPhone.**
+- **A WebKit test-timing problem, fixed in the test (not the site).** WebKit's loader finishes about 0.6 s later than Chromium's (3.05 s vs 2.45 s), and the test started dragging the first Before/After sliders before the loader had cleared. The test now waits for the loader; all 14 sliders then pass.
+
+Page errors: none in any run.
+
+### Rotation while on the Worlds
+In emulation, turning a phone from portrait to landscape at the Worlds left the page scrolled to a different place (Worlds 1,800 px above the screen), so the World correctly paused as off-screen.
+- v3.2 behaves identically, so this is not a v3.3 change. It is probably the emulator keeping the same pixel offset while the page's height changes. A real phone normally keeps your place.
+- Once back on the Worlds, the controller had already switched to the landscape file and played it, and the next World too.
+- Please try rotating on your phone (checklist).
+
+## 7. Unresolved issues and what would resolve them
+
+| Issue | Status | What resolves it |
+|---|---|---|
+| World motion is interpolated, not rendered | all five at 25 fps, rendered frames untouched | native 25 fps frames (section 1 table) |
+| Verdant dragon wingbeat softer than the rendered frames | judged acceptable, flagged for you | your call: keep, or `original` for Verdant (one line in `tools/v33/smooth-default.json`), or native frames |
+| Ashfall deer pass (0.64 s) plays at 6.25 fps | deliberate, to avoid ghosting | native Ashfall frames 33–49 |
+| Phone inactive World labels about 2.4:1 over bright sky | improved from 1.46, not 3:1 | design decision (section 5) |
+| 911 Commercial is 113 MB for 20 s | unchanged: it is your R2 file | optionally, a web encode (about 8 Mb/s would be about 20 MB); only with your go-ahead |
+| WebKit position reset on Pepsi/911 | Linux WebKit only, not reproducible elsewhere | check on iPhone |
+| Rotation at the Worlds | same as v3.2; emulator only | check on iPhone |
+| No physical device testing | stated throughout | your iPhone pass (launch checklist) |
+| InfiniteTalk captions | not started (needs a transcript) | transcript |
+
+## 8. Before / after summary
+
+| | v3.2 | v3.3 |
+|---|---|---|
+| World motion | 6.25 distinct frames per second (6.46 measured) | 25 (Chromium phones 24.5–25.3; desktop 21.8–25.0) |
+| World switch | 0.75 s dip through black (darkest 0.02–0.65) | crossfade, darkest 0.68–1.22 of the footage's own level |
+| World files | five R2 masters, 133.6 MB | 15 files in three sizes; the phone portrait set is 41 MB for all five Worlds |
+| CVs | one PDF (`/cv/jatin-shinde-cv.pdf`) | International (primary) + Creative; old URL redirects |
+| Nav label contrast, phone active | 1.83:1 | 3.12:1 |
+

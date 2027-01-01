@@ -15,6 +15,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const ok = (k, pass, info) => { R.checks[k] = { pass: !!pass, info }; };
   await p.goto(URL, { waitUntil: 'domcontentloaded' });
   await p.waitForFunction(() => window.__site && window.__site.ready, null, { timeout: 60000 }).catch(() => {});
+  // the loader covers the page for 2–3 s after ready; interacting before it clears hits the loader
+  await p.waitForFunction(() => { const L = document.getElementById('loader'); return !L || getComputedStyle(L).display === 'none'; }, null, { timeout: 30000, polling: 100 }).catch(() => {});
 
   // ── 02 Before / After: 4 sets, 14 comparisons ──
   const space = await p.evaluate(() => { const s = document.getElementById('ba-scroll-space'); return { top: s.getBoundingClientRect().top + scrollY, h: s.offsetHeight }; });
