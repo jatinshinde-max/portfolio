@@ -1257,12 +1257,17 @@ const MEDIA = {
   //  ?motion=smooth|original switches every world, for review only; it is not linked.
   //  If a smooth file fails to load, the world falls back to its R2 master.
   worlds: (() => {
-    const SMOOTH = {"world-05": false, "world-03": true, "world-01": false, "world-02": false, "world-04": false};
+    const SMOOTH = {"world-05": true, "world-03": true, "world-01": false, "world-02": false, "world-04": false};
     const FILES = {
       "world-03": {
             "full": "/assets/media/v33/world-03-1080.mp4",
             "landscape": "/assets/media/v33/world-03-720.mp4",
             "portrait": "/assets/media/v33/world-03-portrait.mp4"
+      },
+      "world-05": {
+            "full": "/assets/media/v33/world-05-1080.mp4",
+            "landscape": "/assets/media/v33/world-05-720.mp4",
+            "portrait": "/assets/media/v33/world-05-portrait.mp4"
       }
     };
     const q = new URLSearchParams(location.search).get('motion');
