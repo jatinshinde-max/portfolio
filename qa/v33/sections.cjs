@@ -1,14 +1,14 @@
 // v3.3 sections 02–08: every Before/After comparison (drag + keys), all 11 Commercial films in
 // the viewer (real playback, pause, sound, prev/next, Esc), Private AI demo, Archive filters,
 // JON, contact (copy address, LinkedIn, CV), footer. usage: node sections.cjs <desktop|mobile>
-const { launch: launchBrowser } = require('./browser.cjs');
+const { launch: launchBrowser, NAME } = require('./browser.cjs');
 const MODE = process.argv[2] || 'desktop';
 const URL = process.argv[3] || 'http://localhost:8770/jatin-portfolio-final-v3.3.html';
 const VIEW = MODE === 'desktop' ? { viewport: { width: 1440, height: 900 } } : { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 (async () => {
   const b = await launchBrowser();
-  const ctx = await b.newContext({ ...VIEW, acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'] });
+  const ctx = await b.newContext({ ...VIEW, acceptDownloads: true, ...(NAME === 'chromium' ? { permissions: ['clipboard-read', 'clipboard-write'] } : {}) });
   const p = await ctx.newPage();
   const errs = []; p.on('pageerror', e => errs.push(String(e)));
   const R = { mode: MODE, checks: {}, errs };
@@ -30,7 +30,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
       const box = await c.boundingBox();
       await c.scrollIntoViewIfNeeded();
       const bb = await c.boundingBox();
-      if (MODE === 'desktop') { await p.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await p.mouse.down(); await p.mouse.move(bb.x + bb.width * .25, bb.y + bb.height / 2, { steps: 6 }); await p.mouse.up(); }
+      if (MODE === 'desktop' || NAME !== 'chromium') { await p.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await p.mouse.down(); await p.mouse.move(bb.x + bb.width * .25, bb.y + bb.height / 2, { steps: 6 }); await p.mouse.up(); }
       else { const cdp = await ctx.newCDPSession(p); const y = bb.y + bb.height / 2; await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: bb.x + bb.width / 2, y }] }); for (let k = 1; k <= 6; k++) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: bb.x + bb.width * (.5 - k * .04), y }] }); await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); }
       await sleep(150);
       const dragged = +(await c.getAttribute('aria-valuenow'));
@@ -104,7 +104,8 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   await p.evaluate(() => document.getElementById('contact').scrollIntoView()); await sleep(800);
   await p.click('#copy-mail'); await sleep(400);
   const copied = await p.evaluate(async () => ({ clip: await navigator.clipboard.readText().catch(() => ''), status: document.getElementById('copy-status').textContent }));
-  ok('08: copy address', copied.clip === 'jatinshinde118@gmail.com' && copied.status.length > 0, copied);
+  // Firefox/WebKit give automation no clipboard read permission: there only the status message is checked
+  ok('08: copy address', (NAME !== 'chromium' || copied.clip === 'jatinshinde118@gmail.com') && copied.status.length > 0, copied);
   const links = await p.evaluate(() => [...document.querySelectorAll('#contact a, footer a')].map(a => ({ h: a.getAttribute('href'), t: a.target, rel: a.rel, dl: a.getAttribute('download') })));
   ok('08: LinkedIn opens in a new tab with noopener', links.filter(l => /linkedin/.test(l.h)).every(l => l.t === '_blank' && /noopener/.test(l.rel)), links.filter(l => /linkedin/.test(l.h)));
   // CVs: International (primary) on every general CV link; Creative only in Contact.
