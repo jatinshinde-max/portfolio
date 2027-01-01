@@ -1,71 +1,51 @@
-# imaginatorstudio.com — Launch Checklist (v3.3 candidate; v3.2, v3.1 and v3 kept)
+# imaginatorstudio.com — Launch Checklist (v3.3.1 candidate; v3.3, v3.2, v3.1 and v3 kept)
 
-**Current production (unchanged by v3.3)**
+**Current production (unchanged until you approve)**
 - imaginatorstudio.com is attached to Vercel project **portfolio-p9cf**.
-- It serves production deployment `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe`, built from `main` @ `f28c3fc`.
+- It serves production deployment `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe`, built from `main` @ `f28c3fc`. This is the rollback target.
 - DNS is at **Wix**. The apex `A` record already points to Vercel, so **no DNS change is needed to launch**.
-- Nothing in v3.3 has been promoted. Production stays as it is until you approve.
 
 ---
 
-## Before launch (you)
-- [ ] Open the **v3.3 preview** on your iPhone and on desktop: `dpl_9R5f6Caap5yfFXws5FzwLBGrpaMg` (`portfolio-p9cf-7q4mdnm2e-jatin-shinde-s-projects.vercel.app`). The 23-hour share link is in the chat, or sign in to Vercel.
-- [ ] On the iPhone, also check: Pepsi and 911 Commercial play through without jumping back, and rotating the phone while on the Worlds keeps your place.
-- [ ] **Worlds**, the main change. All five now play at 25 fps, interpolated offline from the 6.25 fps renders. Duration is unchanged, and no original frame was altered.
-  - Switching Worlds crossfades; there is no black dip. The order is still Aurum, Verdant, Ashfall, Luminara, Helios.
-  - Judge the motion yourself. To compare with the old cadence, add `?motion=original` to the URL (report, section 1).
-  - Verdant's dragon wingbeat is softer than the rendered frames.
-  - In Ashfall, the deer that passes close to the camera keeps 0.64 s of rendered frames (6.25 fps) instead of interpolated ones.
-- [ ] **Opening** is unchanged from v3.2: scroll scrub on desktop, muted inline playback on phones.
-- [ ] **CVs**, in Contact:
-  - **Download CV ↓** opens the International CV (`/cv/Jatin_Shinde_International_CV.pdf`, 94,943 B).
-  - **Creative CV ↓** opens `/cv/creative/Jatin-Shinde-CV.pdf` (4,010,165 B).
-  - The old link `/cv/jatin-shinde-cv.pdf` redirects to the International CV.
-  - Both PDFs are served from R2 `portfolio-frames/CV/` unmodified. `Jatin_Shinde_UK_CV_Premium.pdf` is not used anywhere.
-- [ ] Automated QA ran in headless Chromium, Firefox and WebKit. **No physical phone or tablet was used.** Your iPhone check is the deciding test.
-- [ ] Optional: upload the v3.3 Worlds films to R2 (`qa/v33/media.md`). Not required: without it they are served from the Vercel deployment itself.
-- [ ] Optional: review `?jon=quad` (JON_Quad_Rigged candidate). It is not switched on.
-- [ ] Give final visual approval.
+## Before launch (you, about 10 minutes)
+- [ ] Open the **v3.3.1 preview** on your iPhone and on desktop: `dpl_F57pLL5JWw7s3D917MzzHVuTb9m2` (`portfolio-p9cf-6j9cmmh02-jatin-shinde-s-projects.vercel.app`). The 23-hour share link is in the chat, or sign in to Vercel.
+- [ ] **Opening**: on the phone the still image shows at once and the film plays; on desktop the scroll scrubs it.
+- [ ] **Worlds**: each plays smoothly at 25 fps; switching crossfades, never black. On the phone, the World names at the top are easier to read than before (Helios's white sky is the hardest case).
+- [ ] **Rotate the phone** while on the Worlds, then on another section: you should stay where you were.
+- [ ] **Commercial CGI**: open all 11 films in the viewer. 911 Commercial should start quickly on the phone (now 5.2 MB instead of 113 MB).
+- [ ] **CVs** in Contact: **Download CV ↓** opens the International CV; **Creative CV ↓** opens the Creative CV. Both download with their own file names.
+- [ ] **Return to the beginning** scrolls to the top; LinkedIn and email open.
+- [ ] Reply **"Approve production"** in the chat.
 
-## Launch (only after your approval; Claude can do steps 1–3 on request)
-1. In Vercel, open **portfolio-p9cf → Deployments** and pick `dpl_9R5f6Caap5yfFXws5FzwLBGrpaMg`, or any later READY deployment of `claude/busy-volta-5rtmib`, whose site files are identical. `/` serves `jatin-portfolio-final-v3.3.html`, and the page source carries `data-build="v3.3"`.
-2. **⋯ → Promote to Production.** The domain moves to it immediately.
-   - Alternative: merge `claude/busy-volta-5rtmib` into `main`, and the next production build deploys it.
-3. Verify unauthenticated, in a private window, on desktop and phone:
-   - [ ] `https://imaginatorstudio.com/` loads v3.3, with Worlds starting at Aurum.
-   - [ ] Each World plays smoothly when selected, and switching between them crossfades without going black.
-   - [ ] `https://imaginatorstudio.com/assets/media/v33/world-05-1080.mp4` returns 200 and `Accept-Ranges: bytes` (206 for a range request).
-   - [ ] On the phone, the Opening still image shows immediately and the film plays. After locking and unlocking the phone, or switching apps and returning, the Opening and the Worlds resume.
-   - [ ] **Download CV ↓** and **Creative CV ↓** open the right PDFs, and `/cv/jatin-shinde-cv.pdf` still works.
-   - [ ] LinkedIn and email links open; **Return to the beginning** scrolls to the top.
-   - [ ] The 11 Commercial films play, the ComfyUI tabs switch, Salamander loads, and JON greets.
-   - [ ] `/robots.txt`, `/sitemap.xml` and `/assets/v3/og-image.jpg` return 200.
+Automated QA ran in headless Chromium, Firefox and WebKit. **No physical phone, tablet or Mac was used.** Your check on your own devices is the deciding test.
+
+## Launch (Claude does this after your approval)
+1. Promote the v3.3.1 deployment to production (Vercel → portfolio-p9cf → Deployments → ⋯ → **Promote to Production**). Any READY deployment of `claude/busy-volta-5rtmib` from `a8e381e` on has identical site files; later commits change only reports and QA files. The page source carries `data-build="v3.3.1"`.
+2. Verify in an unauthenticated browser, desktop and phone:
+   - [ ] `https://imaginatorstudio.com/` serves v3.3.1 over HTTPS with no Vercel login.
+   - [ ] Opening plays or scrubs; Worlds start at Aurum, play, and crossfade.
+   - [ ] `/assets/media/v33/world-05-1080.mp4` returns 206 for a range request.
+   - [ ] All 11 Commercial films play.
+   - [ ] `/cv/Jatin_Shinde_International_CV.pdf` (94,943 B) and `/cv/creative/Jatin-Shinde-CV.pdf` (4,010,165 B) return the PDFs; `/cv/jatin-shinde-cv.pdf` redirects to the International CV.
+   - [ ] `/robots.txt`, `/sitemap.xml`, `/favicon.svg` and `/assets/v3/og-image.jpg` return 200; `/` carries no `noindex`; the legacy test routes (`/v4`, `/type-a`, …) do.
+3. If anything critical fails, roll back at once (below) and report why.
 4. Optional, recommended: Google Search Console → submit `https://imaginatorstudio.com/sitemap.xml`.
 
 ## Rollback (any time, takes seconds)
-- Vercel → portfolio-p9cf → Deployments → `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe` (main @ f28c3fc) → **Promote to Production**. Or use **Instant Rollback** on the production deployment.
-- Inside the v3.3 deployment, the older builds remain available:
-  - `/jatin-portfolio-final-v3.2.html`, `/jatin-portfolio-final-v3.1.html` and `/jatin-portfolio-final-v3.html`.
-  - Pointing `/` at one of them is a one-line change in `vercel.json`.
-- v3.2 preview: `dpl_7ZivDit7paCGPvGufJAibotocG8i`.
-- R2 originals are untouched: `world-previews/*.mp4`, `Sequence1.mp4`, the gallery and the CVs. The v3.3 films live in a new folder, `assets/media/v33/`.
+- Vercel → portfolio-p9cf → Deployments → `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe` (main @ f28c3fc) → **Promote to Production**, or **Instant Rollback** on the production deployment.
+- Inside the v3.3.1 deployment the earlier builds stay available: `/jatin-portfolio-final-v3.3.html`, `-v3.2.html`, `-v3.1.html`, `-v3.html`. Pointing `/` at one is a one-line change in `vercel.json`.
+- Previews: v3.3 `dpl_9R5f6Caap5yfFXws5FzwLBGrpaMg`, v3.2 `dpl_7ZivDit7paCGPvGufJAibotocG8i`.
+- All R2 originals are untouched (Worlds masters, `Sequence1.mp4`, gallery, Commercial films, CVs).
 
 ## Optional: www redirect
 - In Vercel portfolio-p9cf → Settings → Domains, add `www.imaginatorstudio.com` with **Redirect to imaginatorstudio.com (308)**.
 - In Wix DNS, add **one** record: `CNAME www → cname.vercel-dns.com`. Do not edit any other record, especially MX or TXT for mail.
 
-## Post-launch (not blockers)
-- **Native 25 fps renders** would replace interpolation entirely. These are 1920×1080 frame sequences from the same UE5 cameras:
-
-  | World | Source folder | Frames |
-  |---|---|---|
-  | Aurum | world-05 | 1500 |
-  | Verdant | world-03 | 496 |
-  | Ashfall | world-01 | 444 |
-  | Luminara | world-02 | 664 |
-  | Helios | world-04 | 716 |
-
-  The complete JPEG sequences in `D:\portfolio\assets\frames-jpeg\world-0N\` would do, if they are the full-rate originals.
-- Phone inactive World labels measure about 2.4:1 contrast, still under 3:1. This is a design decision left open (report, section 5).
-- Captions for the InfiniteTalk video (needs a transcript).
-- A real-device pass on iPhone Safari and Android Chrome, plus a screen reader check.
+## Post-launch (not blockers; each in its own preview first)
+- **Native 25 fps renders** to replace interpolation (1920×1080 sequences from the same UE5 cameras): Aurum 1500, Verdant 496, Ashfall 444, Luminara 664, Helios 716 frames. The JPEG sequences in `D:\portfolio\assets\frames-jpeg\world-0N\` may already be these.
+- **R2 migration** of the v3.3 World films and v3.3.1 Commercial encodes: file list and checksums in `qa/v33/media.md`.
+- **Media**: phone-sized versions of the two 4K films (Moisturizer & Cleanser 58 MB, RR Ad 39 MB), and a lighter World set for connections under about 3 Mb/s.
+- **InfiniteTalk captions** (needs a transcript).
+- **Accessibility**: a screen reader pass; the Helios phone labels over white cloud (still under 3:1 in places).
+- **JON**: the `?jon=quad` candidate, only if you want it.
+- A real-device pass on iPhone Safari and Android Chrome.

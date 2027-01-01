@@ -292,7 +292,7 @@
   "05: demo labelled simulated": {
    "pass": true
   },
-  "05: no mention of browser extensions": {
+  "05: no private implementation details": {
    "pass": true
   },
   "06: Selected 12 / All 57 / Renders 13": {

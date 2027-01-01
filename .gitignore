@@ -9,3 +9,6 @@ serve.err
 
 .vercel
 __pycache__/
+
+# per-frame playback captures (results JSON is committed)
+qa/v33/results/v331/playback/**/*.jpg

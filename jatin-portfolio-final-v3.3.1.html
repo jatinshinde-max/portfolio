@@ -2457,7 +2457,7 @@ const commercial = (() => {
     })();
   } else {
     const io = new IntersectionObserver(es => {
-      es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) setFocus(films.findIndex(o => o.b === e.target)); });
+      es.forEach(e => { if (inView && e.isIntersecting && e.intersectionRatio > .6) setFocus(films.findIndex(o => o.b === e.target)); });
     }, { root: vp, threshold: [.6] });
     films.forEach(o => io.observe(o.b));
     jump = i => films[i].b.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });

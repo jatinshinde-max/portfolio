@@ -1,0 +1,35 @@
+{
+ "browser": "chromium",
+ "dev": "desktop",
+ "slow": false,
+ "loaderGoneMs": 2416,
+ "top": {
+  "mode": "scrub",
+  "proven": true,
+  "src": "Sequence1.mp4"
+ },
+ "worldsFirstMotionMs": 0,
+ "overflow": {},
+ "maxMediaInFlight": 11,
+ "maxMediaSet": [
+  "911-commercial-1080.mp4",
+  "Moisturizer%20and%20Cleanser%20Ad-1.mp4",
+  "RR%20Ad.mp4",
+  "H10.mp4",
+  "V5.mp4",
+  "H31.mp4",
+  "V10.mp4",
+  "H22.mp4",
+  "V14.mp4",
+  "H5.mp4",
+  "H26.mp4"
+ ],
+ "consoleErrors": [],
+ "pageErrors": [],
+ "failedRequests": [],
+ "httpErrors": [],
+ "cls": 1.8789,
+ "longTasks": 7,
+ "heapMB": 73.1,
+ "videosPlaying": []
+}

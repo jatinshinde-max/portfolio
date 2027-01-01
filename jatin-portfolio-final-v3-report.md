@@ -66,7 +66,7 @@ Rollback copies kept in place:
 
 **Wording and disclosure:**
 - All "GPT" and "built on top of GPT APIs" wording is removed.
-- Nothing mentions browser extensions, names, providers, prompts, code or credentials.
+- Nothing reveals implementation details, names, providers, prompts, code or credentials.
 
 ### 06 — Archive
 - **Default view:** **Selected 12**, a varied mix of creature/city, gold head, before/after renders, character corridor, environments, planet, glass cube and car, in mixed 16:9, 9:16 and 4:3.

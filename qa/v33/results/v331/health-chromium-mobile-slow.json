@@ -1,0 +1,39 @@
+{
+ "browser": "chromium",
+ "dev": "mobile",
+ "slow": true,
+ "loaderGoneMs": 5773,
+ "top": {
+  "mode": "play",
+  "proven": false,
+  "src": "opening-portrait.mp4"
+ },
+ "worldsFirstMotionMs": null,
+ "overflow": {},
+ "maxMediaInFlight": 13,
+ "maxMediaSet": [
+  "opening-portrait.mp4",
+  "world-05-portrait.mp4",
+  "chocolate-bar.mp4",
+  "H10.mp4",
+  "V5.mp4",
+  "H31.mp4",
+  "V10.mp4",
+  "H22.mp4",
+  "V14.mp4",
+  "H5.mp4",
+  "H26.mp4",
+  "V7.mp4",
+  "JON%20wave.glb"
+ ],
+ "consoleErrors": [],
+ "pageErrors": [],
+ "failedRequests": [],
+ "httpErrors": [],
+ "cls": 0.0434,
+ "longTasks": 1,
+ "heapMB": 9.5,
+ "videosPlaying": [
+  "opening-portrait.mp4"
+ ]
+}

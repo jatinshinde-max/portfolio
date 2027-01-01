@@ -1,0 +1,33 @@
+{
+ "browser": "chromium",
+ "dev": "mobile",
+ "slow": false,
+ "loaderGoneMs": 2336,
+ "top": {
+  "mode": "play",
+  "proven": true,
+  "src": "opening-portrait.mp4"
+ },
+ "worldsFirstMotionMs": 0,
+ "overflow": {},
+ "maxMediaInFlight": 7,
+ "maxMediaSet": [
+  "V10.mp4",
+  "H22.mp4",
+  "V14.mp4",
+  "H5.mp4",
+  "H26.mp4",
+  "V7.mp4",
+  "JON%20wave.glb"
+ ],
+ "consoleErrors": [],
+ "pageErrors": [],
+ "failedRequests": [],
+ "httpErrors": [],
+ "cls": 0.008,
+ "longTasks": 7,
+ "heapMB": 51,
+ "videosPlaying": [
+  "opening-portrait.mp4"
+ ]
+}

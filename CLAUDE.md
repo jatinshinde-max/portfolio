@@ -296,4 +296,14 @@ D:\portfolio\
   - QA in Chromium, Firefox and WebKit (Linux, headless, no devices): qa/v33/.
   - Report: jatin-portfolio-final-v3.3-report.md. Candidate dpl_9R5f6Caap5yfFXws5FzwLBGrpaMg.
   - Native 25 fps frames needed to replace interpolation: 1500/496/444/664/716 (world-05/03/01/02/04).
-- [ ] Next: Jatin tests v3.3 on iPhone and desktop → approve → promote dpl_9R5f6Caap5yfFXws5FzwLBGrpaMg to production
+- [02/01/2027] v3.3.1 (jatin-portfolio-final-v3.3.1.html, built by tools/v331/build.py from v3.3), now served at / on the preview.
+  v3.3, v3.2, v3.1 and v3 kept.
+  - Commercial: web encodes in assets/media/v331 (jsDelivr @fe1171a) for 911 (1080 desktop, 720 phones), Pepsi, Chocolate Bar,
+    Facewash and Shoe; each falls back to its R2 original. The originals with ~6 s keyframes stalled in WebKit.
+  - Downloads: a World switched away from stops downloading; the phone Opening parks off screen; the phone Commercial strip
+    no longer loads at page load.
+  - Rotation keeps the visitor's place (tools/v331/keep-place.js). Phone World labels: stronger local band, opacity .88.
+  - noindex on legacy test routes. Commercial desktop pin causes scroll-time CLS (pre-existing), left for post-launch.
+  - R2 upload not done (no Cloudflare access): checksums in qa/v33/media.md.
+  - Report: jatin-portfolio-final-v3.3.1-report.md. QA: qa/v33/results/v331/. Rollback: dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe.
+- [ ] Next: Jatin tests v3.3.1 on iPhone and desktop → approves → promote the v3.3.1 preview to production

@@ -104,6 +104,10 @@ rep('#w-index::before{inset:calc(-1 * (var(--hud-h) + 1rem)) calc(-1 * var(--g))
 rep("window.__site.ready = true;\n</script>", (pathlib.Path(__file__).resolve().parent / 'keep-place.js').read_text() + "window.__site.ready = true;\n</script>")
 
 # ── version marker ──
+# Phones: the strip observer's root is the strip itself, so at load film 0 counts as visible inside it
+# although Commercial is far below. Act only while the section is on screen (it focuses film 0 on arrival).
+rep("es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) setFocus(films.findIndex(o => o.b === e.target)); });",
+    "es.forEach(e => { if (inView && e.isIntersecting && e.intersectionRatio > .6) setFocus(films.findIndex(o => o.b === e.target)); });")
 rep('<html lang="en" data-build="v3.3">', '<html lang="en" data-build="v3.3.1">')
 
 OUT.write_text(s)

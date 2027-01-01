@@ -86,7 +86,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const ps = await p.evaluate(() => ({ text: document.getElementById('ps-copy').textContent.length, sim: /simulat/i.test(document.getElementById('ps-run').closest('section').textContent), ext: /extension/i.test(document.body.innerText) }));
   ok('05: demo generates copy', ps.text > 40, ps);
   ok('05: demo labelled simulated', ps.sim);
-  ok('05: no mention of browser extensions', !ps.ext);
+  ok('05: no private implementation details', !ps.ext);
 
   // ── 06 Archive filters ──
   await p.evaluate(() => document.getElementById('archive').scrollIntoView()); await sleep(1200);

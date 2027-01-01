@@ -191,7 +191,7 @@ Built by `python3 tools/v32/build.py` from v3.1, using exact-string edits only, 
 | **Interaction suite**, 6 configurations (desktop, 390, 360, 430, landscape, reduced motion): Worlds order and keys/swipe; Opening source per device; skips 02 → Commercial and 03 → ComfyUI (with no snap-back); chapter indicator; ComfyUI order and default Trellis; Salamander GLB requested only at Section 04 and released/rebuilt on tab changes; MiniMax/InfiniteTalk play and pause; Commercial on revisit; Index → Archive; signature; Return to the beginning | **20–22 checks per configuration, all pass** |
 | **Before/After:** all 14 comparisons reached across the 4 sets; images load; drag (mouse and touch) and arrow keys move every divider | pass (desktop + phone) |
 | **Commercial:** all **11 films** play in the viewer (≈1.5 s advance in 1.5 s each, 11 distinct titles); pause/resume; sound toggle on films with audio, disabled control on films without; Esc closes and releases the video | pass (desktop + phone) |
-| **Private AI Systems:** demo generates copy, is labelled simulated, and the page never mentions browser extensions | pass |
+| **Private AI Systems:** demo generates copy, is labelled simulated, and the page reveals no private implementation details | pass |
 | **Archive:** Selected 12 / All 57 / Renders 13 | pass |
 | **JON:** renders (WebGL) | pass |
 | **Contact:** copy address (clipboard verified); LinkedIn opens in a new tab with `noopener`; CV returns the PDF and downloads; footer present; no phone number anywhere on the page | pass |

@@ -1,0 +1,33 @@
+{
+ "browser": "firefox",
+ "dev": "desktop",
+ "slow": false,
+ "loaderGoneMs": 2959,
+ "top": {
+  "mode": "scrub",
+  "proven": true,
+  "src": "Sequence1.mp4"
+ },
+ "worldsFirstMotionMs": 0,
+ "overflow": {},
+ "maxMediaInFlight": 5,
+ "maxMediaSet": [
+  "V10.mp4",
+  "H22.mp4",
+  "V14.mp4",
+  "H5.mp4",
+  "H26.mp4"
+ ],
+ "consoleErrors": [
+  "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  WebGL creation failed: \n* AllowWebgl2:false restricts context creation on this system. ()",
+  "THREE.WebGLRenderer: A WebGL context could not be created. Reason:  WebGL creation failed: \n* AllowWebgl2:false restricts context creation on this system. ()",
+  "THREE.WebGLRenderer: Error creating WebGL context."
+ ],
+ "pageErrors": [],
+ "failedRequests": [],
+ "httpErrors": [],
+ "cls": 0,
+ "longTasks": 0,
+ "heapMB": null,
+ "videosPlaying": []
+}
