@@ -3,7 +3,7 @@
 const { launch: launchBrowser } = require('./browser.cjs');
 const MODE = process.argv[2] || 'desktop';
 const SHOTS = process.argv[3] || '/home/user/portfolio/qa/v33/screens';
-const PAGE = 'jatin-portfolio-final-v3.3.html';
+const PAGE = process.env.PAGE || 'jatin-portfolio-final-v3.3.html';
 const VIEW = {
   desktop: { viewport: { width: 1440, height: 900 } },
   mobile: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },

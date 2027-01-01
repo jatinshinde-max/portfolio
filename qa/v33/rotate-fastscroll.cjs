@@ -1,5 +1,5 @@
 const { launch, NAME } = require('/home/user/portfolio/qa/v33/browser.cjs');
-const U = 'http://127.0.0.1:8770/jatin-portfolio-final-v3.3.html', S = '/tmp/claude-0/s/804914489029/scratchpad/v33/final';
+const U = process.env.U || 'http://127.0.0.1:8770/jatin-portfolio-final-v3.3.html', S = process.env.S || '/tmp/claude-0/s/804914489029/scratchpad/v33/final';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const luma = async (p, tag) => { const b = await p.screenshot({ path: `${S}/${tag}.jpg`, type: 'jpeg', quality: 60 }); return p.evaluate(async d => { const im = new Image(); im.src = 'data:image/jpeg;base64,' + d; await im.decode(); const c = document.createElement('canvas'); c.width = 64; c.height = 64; const x = c.getContext('2d'); x.drawImage(im, 0, 0, 64, 64); const a = x.getImageData(0, 0, 64, 64).data; let s = 0; for (let i = 0; i < a.length; i += 4) s += .2126 * a[i] + .7152 * a[i + 1] + .0722 * a[i + 2]; return +(s / 4096).toFixed(1); }, b.toString('base64')); };
 (async () => {

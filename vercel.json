@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/jatin-portfolio-final-v3.3.html"
+      "destination": "/jatin-portfolio-final-v3.3.1.html"
     },
     {
       "source": "/cv/Jatin_Shinde_International_CV.pdf",
@@ -96,6 +96,15 @@
     },
     {
       "source": "/(.+)\\.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/(test-mp4|test-seq|type-a|type-b|type-c|worlds-test|worlds-preview|v4|v5|archive|work/.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
