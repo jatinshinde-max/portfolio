@@ -1,0 +1,27 @@
+{
+ "url": "http://127.0.0.1:8770/jatin-portfolio-final-v3.3.html?motion=smooth",
+ "dev": "desktop",
+ "errors": [],
+ "res": [
+  {
+   "world": 1,
+   "name": "Verdant",
+   "motion": "smooth",
+   "kind": "full",
+   "firstMotionMs": 275,
+   "src": "world-03-1080.mp4",
+   "w": 1920,
+   "h": 1080,
+   "rate": 1,
+   "paused": false,
+   "wallMs": 5000,
+   "mediaAdvance": 5,
+   "distinctFrames": 111,
+   "distinctPerMediaSecond": 22.38,
+   "waits": 0,
+   "stalls": 0,
+   "dropped": 9,
+   "decoded": 125
+  }
+ ]
+}

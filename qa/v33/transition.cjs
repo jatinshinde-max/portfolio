@@ -2,7 +2,7 @@
 // reports the darkest moment of each switch against the two worlds it connects, so a dip
 // to black (v3.2) or an uncovered empty layer shows up as a luma drop.
 // usage: node transition.cjs <url> <desktop|mobile> <out.json> [--slow] [--reduce]
-const { chromium } = require('playwright');
+const { launch: launchBrowser } = require('./browser.cjs');
 const fs = require('fs');
 const [url, dev = 'desktop', out = 'transition.json', ...flags] = process.argv.slice(2);
 const SLOW = flags.includes('--slow'), REDUCE = flags.includes('--reduce');
@@ -25,7 +25,7 @@ async function luma(p, clip) {
 }
 
 (async () => {
-  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'] });
+  const b = await launchBrowser();
   const ctx = await b.newContext({ ...DEV, reducedMotion: REDUCE ? 'reduce' : 'no-preference' });
   const p = await ctx.newPage();
   if (SLOW) { const c = await ctx.newCDPSession(p); await c.send('Network.enable'); await c.send('Network.emulateNetworkConditions', { offline: false, latency: 300, downloadThroughput: 1.6e6 / 8, uploadThroughput: 750e3 / 8 }); }

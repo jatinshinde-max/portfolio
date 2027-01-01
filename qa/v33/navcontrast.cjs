@@ -2,14 +2,14 @@
 // while each world plays and estimates text contrast from the label glyph pixels vs the
 // pixels around them (WCAG ratio of the median glyph luminance against the local
 // background). usage: node navcontrast.cjs <url> <desktop|mobile> <outdir>
-const { chromium } = require('playwright');
+const { launch: launchBrowser } = require('./browser.cjs');
 const fs = require('fs');
 const [url, dev = 'desktop', out = 'nav'] = process.argv.slice(2);
 fs.mkdirSync(out, { recursive: true });
 const DEV = dev === 'desktop' ? { viewport: { width: 1440, height: 900 } } : { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 (async () => {
-  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'] });
+  const b = await launchBrowser();
   const p = await (await b.newContext(DEV)).newPage();
   await p.goto(url, { waitUntil: 'domcontentloaded' });
   await p.waitForFunction(() => window.__site && window.__site.worlds, null, { timeout: 60000 });

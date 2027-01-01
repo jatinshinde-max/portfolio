@@ -40,7 +40,30 @@ rep('  <div id="w-dip"></div>\n', '')
 rep('#w-dip{position:absolute;inset:0;z-index:6;background:#000;opacity:0;pointer-events:none}', '')
 
 # ── Worlds media (see media.py / qa/v33/media.md) ──
-WORLD_MEDIA = (HERE / 'world-media.js').read_text().rstrip('\n')
+# smooth files live in assets/media/v33/; each is served by jsDelivr pinned to MEDIA_COMMIT
+# when it fits jsDelivr's 20 MB file limit (public, byte ranges), else same-origin by Vercel.
+# After an upload to R2 (qa/v33/media.md), set R2_V33 to serve every file from there.
+import json, os
+MEDIA_COMMIT = os.environ.get('MEDIA_COMMIT', '')
+R2_V33 = os.environ.get('R2_V33', '')  # e.g. https://pub-….r2.dev/world-previews-v33
+SMOOTH_DEFAULT = json.loads((HERE / 'smooth-default.json').read_text())
+V33 = ROOT / 'assets' / 'media' / 'v33'
+files = {}
+for slug in ['world-01', 'world-02', 'world-03', 'world-04', 'world-05']:
+    names = {'full': f'{slug}-1080.mp4', 'landscape': f'{slug}-720.mp4', 'portrait': f'{slug}-portrait.mp4'}
+    if not all((V33 / n).exists() for n in names.values()):
+        continue
+    def url(n):
+        if R2_V33:
+            return f'{R2_V33}/{n}'
+        if MEDIA_COMMIT and (V33 / n).stat().st_size <= 19_500_000:
+            return f'https://cdn.jsdelivr.net/gh/jatinshinde-max/portfolio@{MEDIA_COMMIT}/assets/media/v33/{n}'
+        return f'/assets/media/v33/{n}'
+    files[slug] = {k: url(n) for k, n in names.items()}
+WORLD_MEDIA = ((HERE / 'world-media.js').read_text().rstrip('\n')
+               .replace('__SMOOTH__', json.dumps(SMOOTH_DEFAULT))
+               .replace('__FILES__', json.dumps(files, indent=6).replace('\n}', '\n    }')))
+print('smooth files:', {k: list(v.values()) for k, v in files.items()})
 swap('  worlds: {\n    full: slug =>', '  },\n};\nwindow.__site.media = MEDIA;', WORLD_MEDIA + '\n};\nwindow.__site.media = MEDIA;')
 
 # ── CVs: International (primary, every general CV link) and Creative (Contact only).

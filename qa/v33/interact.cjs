@@ -1,6 +1,6 @@
 // v3.2 interaction QA (from v3.1): skips, ComfyUI order + lazy Salamander, closing, Index, Worlds keys,
 // reduced motion. usage: node interact.cjs [desktop|mobile|m360|m430|land|reduced] [screens-dir]
-const { chromium } = require('playwright');
+const { launch: launchBrowser } = require('./browser.cjs');
 const MODE = process.argv[2] || 'desktop';
 const SHOTS = process.argv[3] || '/home/user/portfolio/qa/v33/screens';
 const PAGE = 'jatin-portfolio-final-v3.3.html';
@@ -16,7 +16,7 @@ const R = { mode: MODE, checks: {} };
 const ok = (k, v, info) => { R.checks[k] = { pass: !!v, ...(info !== undefined ? { info } : {}) }; };
 (async () => {
   require('fs').mkdirSync(SHOTS, { recursive: true });
-  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'] });
+  const b = await launchBrowser();
   const ctx = await b.newContext(VIEW);
   const p = await ctx.newPage();
   const errs = [], fails = [], reqs = [];

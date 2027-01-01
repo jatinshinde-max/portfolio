@@ -41,7 +41,10 @@ const worlds = (() => {
   const qs = new URLSearchParams(location.search);
   const RATE = clamp(+qs.get('worldrate') || 1, .25, 4);
   const usePortrait = () => isMob && innerWidth / innerHeight < .8;
-  const srcOf = i => usePortrait() ? MEDIA.worlds.portrait(WORLDS[i].slug) : MEDIA.worlds.full(WORLDS[i].slug);
+  // portrait phones: the 608×1080 centre crop; phones held sideways (and small touch
+  // tablets): 720p; everything else: 1080p
+  const kind = () => usePortrait() ? 'portrait' : (isMob || isTouch) && Math.max(innerWidth, innerHeight) < 1100 ? 'landscape' : 'full';
+  const srcOf = i => MEDIA.worlds[kind()](WORLDS[i].slug);
   const posterOf = i => usePortrait() ? MEDIA.worlds.posterPortrait(WORLDS[i].slug) : MEDIA.worlds.poster(WORLDS[i].slug);
   let want = 0, top = -1, proven = false, inView = false, started = false, token = 0;
   let blocked = false, userStarted = false, preloadTimer = 0;
@@ -358,7 +361,7 @@ const worlds = (() => {
   // rotating a phone switches between the portrait crop and the full frame
   let rt = 0;
   addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => {
-    if (!isMob || top < 0 || fellBack.has(want) || slotSrc[top] === srcOf(want)) return;
+    if (!(isMob || isTouch) || top < 0 || fellBack.has(want) || slotSrc[top] === srcOf(want)) return;
     slotSrc[top] = ''; if (started) go(want, true);
   }, 300); });
 
@@ -380,7 +383,7 @@ const worlds = (() => {
     go, pause: () => vids.forEach(x => x.pause()),
     state: () => {
       const v = top >= 0 ? vids[top] : null;
-      return { cur: want, top, proven, blocked, rate: RATE, slotWorld: [...slotWorld], src: v ? slotSrc[top].split('/').pop() : '', t: v ? +v.currentTime.toFixed(2) : 0, paused: v ? v.paused : true, poster: posterOn(), err: [...err.keys()], fellBack: [...fellBack], waits: v ? v.stats.waits : 0, stalls: v ? v.stats.stalls : 0, log: log.slice() };
+      return { cur: want, motion: MEDIA.worlds.motion(WORLDS[want].slug), kind: kind(), top, proven, blocked, rate: RATE, slotWorld: [...slotWorld], src: v ? slotSrc[top].split('/').pop() : '', t: v ? +v.currentTime.toFixed(2) : 0, paused: v ? v.paused : true, poster: posterOn(), err: [...err.keys()], fellBack: [...fellBack], waits: v ? v.stats.waits : 0, stalls: v ? v.stats.stalls : 0, log: log.slice() };
     },
   };
 })();

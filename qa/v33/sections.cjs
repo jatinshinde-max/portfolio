@@ -1,13 +1,13 @@
 // v3.3 sections 02–08: every Before/After comparison (drag + keys), all 11 Commercial films in
 // the viewer (real playback, pause, sound, prev/next, Esc), Private AI demo, Archive filters,
 // JON, contact (copy address, LinkedIn, CV), footer. usage: node sections.cjs <desktop|mobile>
-const { chromium } = require('playwright');
+const { launch: launchBrowser } = require('./browser.cjs');
 const MODE = process.argv[2] || 'desktop';
 const URL = process.argv[3] || 'http://localhost:8770/jatin-portfolio-final-v3.3.html';
 const VIEW = MODE === 'desktop' ? { viewport: { width: 1440, height: 900 } } : { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 (async () => {
-  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'] });
+  const b = await launchBrowser();
   const ctx = await b.newContext({ ...VIEW, acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'] });
   const p = await ctx.newPage();
   const errs = []; p.on('pageerror', e => errs.push(String(e)));
