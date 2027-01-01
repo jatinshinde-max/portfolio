@@ -1,0 +1,307 @@
+{
+ "mode": "mobile",
+ "checks": {
+  "no GLB during initial load": {
+   "pass": true,
+   "info": []
+  },
+  "phone Opening plays the light derivative": {
+   "pass": true
+  },
+  "worlds order": {
+   "pass": true,
+   "info": {
+    "name": "Aurum",
+    "order": [
+     "Aurum",
+     "Verdant",
+     "Ashfall",
+     "Luminara",
+     "Helios"
+    ],
+    "nums": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05"
+    ],
+    "cur": "01",
+    "accent": "#c4a028",
+    "src": "world-05-portrait.mp4"
+   }
+  },
+  "worlds swipe → Verdant": {
+   "pass": true,
+   "info": {
+    "cur": 1,
+    "motion": "smooth",
+    "kind": "portrait",
+    "top": 0,
+    "proven": true,
+    "blocked": false,
+    "rate": 1,
+    "slotWorld": [
+     0,
+     1
+    ],
+    "src": "world-05-portrait.mp4",
+    "t": 1.94,
+    "paused": false,
+    "poster": false,
+    "err": [],
+    "fellBack": [],
+    "waits": 1,
+    "stalls": 0,
+    "log": [
+     {
+      "to": "Verdant",
+      "t": 7000
+     },
+     {
+      "to": "Aurum",
+      "t": 4814,
+      "result": "playing",
+      "playingMs": 0
+     }
+    ]
+   }
+  },
+  "skip 02 visible": {
+   "pass": true,
+   "info": {
+    "x": 149.640625,
+    "y": 783.125,
+    "width": 220.359375,
+    "height": 44
+   }
+  },
+  "skip 02 lands at Commercial": {
+   "pass": true,
+   "info": {
+    "y1": 7464,
+    "cmTop": 7464
+   }
+  },
+  "chapter indicator 03": {
+   "pass": true,
+   "info": "Commercial CGI"
+  },
+  "no snap yank after skip 02": {
+   "pass": true,
+   "info": 7464
+  },
+  "skip 03 visible": {
+   "pass": true,
+   "info": {
+    "x": 205.140625,
+    "y": 174.640625,
+    "width": 164.859375,
+    "height": 44
+   }
+  },
+  "skip 03 lands at ComfyUI": {
+   "pass": true,
+   "info": {
+    "y2": 8586,
+    "cfTop": 8586
+   }
+  },
+  "commercial films paused after skip": {
+   "pass": true
+  },
+  "no snap yank after skip 03": {
+   "pass": true,
+   "info": 8586
+  },
+  "comfy order + default Trellis": {
+   "pass": true,
+   "info": {
+    "s": {
+     "active": 0,
+     "case": "trellis",
+     "inView": true,
+     "videos": [
+      {
+       "src": "",
+       "paused": true,
+       "muted": true,
+       "t": 0,
+       "w": 0,
+       "h": 0
+      },
+      {
+       "src": "",
+       "paused": true,
+       "muted": true,
+       "t": 0,
+       "w": 0,
+       "h": 0
+      }
+     ],
+     "salamander": {
+      "state": "ready",
+      "file": "/assets/models/salamander-2k.glb",
+      "tex": 2048,
+      "bytes": 8720016,
+      "tris": 565748,
+      "textures": 6,
+      "renders": 12,
+      "builds": 1,
+      "disposed": 0,
+      "contextLost": 0,
+      "error": null
+     }
+    },
+    "tabs": [
+     "lab-t0:01 · 3D:lab-p0:true",
+     "lab-t1:02 · Film:lab-p1:false",
+     "lab-t2:03 · Video:lab-p2:false"
+    ],
+    "panels": [
+     "lab-p0:trellis:lab-t0:v",
+     "lab-p1:minimax:lab-t1:h",
+     "lab-p2:infinitetalk:lab-t2:h"
+    ],
+    "csn": [
+     "Case study 01 · Pixal3D / Trellis2",
+     "Case study 02 · MiniMax H3",
+     "Case study 03 · Wan 2.1 InfiniteTalk"
+    ]
+   }
+  },
+  "Salamander GLB requested only after reaching 04": {
+   "pass": true,
+   "info": "salamander-2k.glb"
+  },
+  "ArrowRight → MiniMax plays, Salamander released": {
+   "pass": true,
+   "info": {
+    "case": "minimax",
+    "v": [
+     {
+      "src": "https://pub-88341f47988743aba3154d2af5c6327e.r2.dev/Comfyui/Minimax%20H3%20OP.mp4",
+      "paused": false,
+      "muted": true,
+      "t": 3.1,
+      "w": 640,
+      "h": 356
+     },
+     {
+      "src": "",
+      "paused": true,
+      "muted": true,
+      "t": 0,
+      "w": 0,
+      "h": 0
+     }
+    ],
+    "sal": "idle"
+   }
+  },
+  "ArrowRight → InfiniteTalk plays, MiniMax paused": {
+   "pass": true,
+   "info": [
+    {
+     "src": "https://pub-88341f47988743aba3154d2af5c6327e.r2.dev/Comfyui/Minimax%20H3%20OP.mp4",
+     "paused": true,
+     "muted": true,
+     "t": 3.2,
+     "w": 640,
+     "h": 356
+    },
+    {
+     "src": "https://pub-88341f47988743aba3154d2af5c6327e.r2.dev/Comfyui/InfiniteTalk%20output_Demo.mp4",
+     "paused": false,
+     "muted": true,
+     "t": 3.1,
+     "w": 832,
+     "h": 480
+    }
+   ]
+  },
+  "Home → Trellis, Salamander rebuilt, videos paused": {
+   "pass": true,
+   "info": {
+    "sal": "ready"
+   }
+  },
+  "Index → Archive lands": {
+   "pass": true,
+   "info": {
+    "y": 13162,
+    "t": 13162
+   }
+  },
+  "Fin. removed, signature present": {
+   "pass": true,
+   "info": {
+    "finText": false,
+    "sign": "Jatin Shinde — CGI & VFX Artist",
+    "btn": "Return to the beginning ↑",
+    "signVisible": true,
+    "scrim": true,
+    "hudOverlap": false
+   }
+  },
+  "Return to the beginning": {
+   "pass": true,
+   "info": {
+    "y": 0,
+    "focus": "hud-mark",
+    "op": {
+     "mode": "play",
+     "src": "opening-portrait.mp4",
+     "proven": true,
+     "blocked": false,
+     "error": "",
+     "inView": true,
+     "t": 1.41,
+     "paused": false,
+     "rate": 1,
+     "plays": 4,
+     "waits": 1,
+     "stalls": 0,
+     "still": false
+    }
+   }
+  }
+ },
+ "opening": {
+  "mode": "play",
+  "src": "opening-portrait.mp4",
+  "proven": true,
+  "blocked": false,
+  "error": "",
+  "inView": true,
+  "t": 4.36,
+  "paused": false,
+  "rate": 1,
+  "plays": 3,
+  "waits": 1,
+  "stalls": 0,
+  "still": false
+ },
+ "commercialLoaded": {
+  "before": 3,
+  "after": 3
+ },
+ "openingAfterReturn": {
+  "mode": "play",
+  "src": "opening-portrait.mp4",
+  "proven": true,
+  "blocked": false,
+  "error": "",
+  "inView": true,
+  "t": 2.92,
+  "paused": false,
+  "rate": 1,
+  "plays": 4,
+  "waits": 1,
+  "stalls": 0,
+  "still": false
+ },
+ "errs": [],
+ "fails": [],
+ "summary": "PASS no GLB during initial load\nPASS phone Opening plays the light derivative\nPASS worlds order\nPASS worlds swipe → Verdant\nPASS skip 02 visible\nPASS skip 02 lands at Commercial\nPASS chapter indicator 03\nPASS no snap yank after skip 02\nPASS skip 03 visible\nPASS skip 03 lands at ComfyUI\nPASS commercial films paused after skip\nPASS no snap yank after skip 03\nPASS comfy order + default Trellis\nPASS Salamander GLB requested only after reaching 04\nPASS ArrowRight → MiniMax plays, Salamander released\nPASS ArrowRight → InfiniteTalk plays, MiniMax paused\nPASS Home → Trellis, Salamander rebuilt, videos paused\nPASS Index → Archive lands\nPASS Fin. removed, signature present\nPASS Return to the beginning"
+}

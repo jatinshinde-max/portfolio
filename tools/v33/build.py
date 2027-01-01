@@ -44,7 +44,7 @@ rep('#w-dip{position:absolute;inset:0;z-index:6;background:#000;opacity:0;pointe
 # when it fits jsDelivr's 20 MB file limit (public, byte ranges), else same-origin by Vercel.
 # After an upload to R2 (qa/v33/media.md), set R2_V33 to serve every file from there.
 import json, os
-MEDIA_COMMIT = os.environ.get('MEDIA_COMMIT', '')
+MEDIA_COMMIT = os.environ.get('MEDIA_COMMIT', '536c4bde990a21b6e8cb876977dc6ca721f3cb5f')  # commit that holds all five v3.3 films
 R2_V33 = os.environ.get('R2_V33', '')  # e.g. https://pub-….r2.dev/world-previews-v33
 SMOOTH_DEFAULT = json.loads((HERE / 'smooth-default.json').read_text())
 V33 = ROOT / 'assets' / 'media' / 'v33'
