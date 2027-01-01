@@ -6,12 +6,12 @@ Build: `jatin-portfolio-final-v3.3.1.html`, made by `tools/v331/build.py` from v
 
 | | |
 |---|---|
-| Preview URL | `portfolio-p9cf-6j9cmmh02-jatin-shinde-s-projects.vercel.app` (`dpl_F57pLL5JWw7s3D917MzzHVuTb9m2`, commit `a8e381e`) |
+| Preview URL | `portfolio-p9cf-ff6px8482-jatin-shinde-s-projects.vercel.app` (`dpl_26gnBbcYhghJ8uW4GsyRtCkztizn`, commit `9029a3d`) |
 | Share link | 23-hour link in the chat, not in this public repository. Project and production protection unchanged. |
-| Deployment to promote | the latest READY deployment of `claude/busy-volta-5rtmib`; every one from `a8e381e` on serves the same site files |
+| Deployment to promote | the latest READY deployment of `claude/busy-volta-5rtmib`; every one from `9029a3d` on serves the same site files |
 | Production now | `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe` (main @ `f28c3fc`), also the rollback target |
 
-Verified on the preview: `/` serves this build byte for byte (apart from Vercel's preview-only feedback script); the Creative CV returns 4,010,165 bytes as `application/pdf` with its own filename.
+Verified on the preview: `/` serves this build byte for byte (apart from Vercel's preview-only feedback script); the International CV (94,943 B) and Creative CV (4,010,165 B) return as `application/pdf` with their own filenames.
 
 ## 2. What changed from v3.3
 
@@ -64,7 +64,7 @@ Desktop 1080 cadence in Firefox (about 12 fps with dropped frames) and in WebKit
 Checked in the source and on the preview:
 - Title, description, canonical `https://imaginatorstudio.com/`, robots meta `index,follow`, Open Graph and Twitter card (`og-image.jpg`, 1200×630), JSON-LD Person, `favicon.svg`.
 - `robots.txt` (disallows `/qa/`, names the sitemap), `sitemap.xml`.
-- `noindex` now on the legacy test routes (verified on the preview for `/v4`).
+- `noindex` rule added for the legacy test routes. Vercel marks every preview `noindex`, so this is checked on production right after promotion.
 - HTTPS only; `mailto:` and LinkedIn links; no phone number, placeholders, debug output or private-system implementation details in the page.
 - CV routes unchanged from v3.3: International (94,943 B) and Creative (4,010,165 B), each served inline with its own filename, and the old `/cv/jatin-shinde-cv.pdf` redirecting to International.
 - The preview needs a Vercel login or the share link, as before; production is public. Project protection settings were not changed.

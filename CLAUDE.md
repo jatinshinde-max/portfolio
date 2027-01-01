@@ -306,4 +306,4 @@ D:\portfolio\
   - noindex on legacy test routes. Commercial desktop pin causes scroll-time CLS (pre-existing), left for post-launch.
   - R2 upload not done (no Cloudflare access): checksums in qa/v33/media.md.
   - Report: jatin-portfolio-final-v3.3.1-report.md. QA: qa/v33/results/v331/. Rollback: dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe.
-- [ ] Next: Jatin tests v3.3.1 on iPhone and desktop → approves → promote the v3.3.1 preview to production
+- [ ] Next: Jatin tests v3.3.1 on iPhone and desktop → approves → promote dpl_26gnBbcYhghJ8uW4GsyRtCkztizn (or a later READY deployment of the branch) to production

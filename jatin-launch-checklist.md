@@ -8,7 +8,7 @@
 ---
 
 ## Before launch (you, about 10 minutes)
-- [ ] Open the **v3.3.1 preview** on your iPhone and on desktop: `dpl_F57pLL5JWw7s3D917MzzHVuTb9m2` (`portfolio-p9cf-6j9cmmh02-jatin-shinde-s-projects.vercel.app`). The 23-hour share link is in the chat, or sign in to Vercel.
+- [ ] Open the **v3.3.1 preview** on your iPhone and on desktop: `dpl_26gnBbcYhghJ8uW4GsyRtCkztizn` (`portfolio-p9cf-ff6px8482-jatin-shinde-s-projects.vercel.app`). The 23-hour share link is in the chat, or sign in to Vercel.
 - [ ] **Opening**: on the phone the still image shows at once and the film plays; on desktop the scroll scrubs it.
 - [ ] **Worlds**: each plays smoothly at 25 fps; switching crossfades, never black. On the phone, the World names at the top are easier to read than before (Helios's white sky is the hardest case).
 - [ ] **Rotate the phone** while on the Worlds, then on another section: you should stay where you were.
@@ -20,7 +20,7 @@
 Automated QA ran in headless Chromium, Firefox and WebKit. **No physical phone, tablet or Mac was used.** Your check on your own devices is the deciding test.
 
 ## Launch (Claude does this after your approval)
-1. Promote the v3.3.1 deployment to production (Vercel → portfolio-p9cf → Deployments → ⋯ → **Promote to Production**). Any READY deployment of `claude/busy-volta-5rtmib` from `a8e381e` on has identical site files; later commits change only reports and QA files. The page source carries `data-build="v3.3.1"`.
+1. Promote the v3.3.1 deployment to production (Vercel → portfolio-p9cf → Deployments → ⋯ → **Promote to Production**). Any READY deployment of `claude/busy-volta-5rtmib` from `9029a3d` on has identical site files; later commits change only reports and QA files. The page source carries `data-build="v3.3.1"`.
 2. Verify in an unauthenticated browser, desktop and phone:
    - [ ] `https://imaginatorstudio.com/` serves v3.3.1 over HTTPS with no Vercel login.
    - [ ] Opening plays or scrubs; Worlds start at Aurum, play, and crossfade.
