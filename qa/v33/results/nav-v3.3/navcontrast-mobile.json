@@ -1,0 +1,647 @@
+{
+ "url": "http://127.0.0.1:8770/jatin-portfolio-final-v3.3.html",
+ "dev": "mobile",
+ "summary": {
+  "inactiveVsBrightBg": {
+   "min": 1.12,
+   "median": 2.03,
+   "below3": 60,
+   "n": 60
+  },
+  "inactiveVsMedianBg": {
+   "min": 1.71,
+   "median": 2.39,
+   "below3": 60,
+   "n": 60
+  },
+  "activeVsBrightBg": {
+   "min": 1.4,
+   "median": 2.8,
+   "below3": 8,
+   "n": 15
+  },
+  "activeVsMedianBg": {
+   "min": 2.17,
+   "median": 3.12,
+   "below3": 7,
+   "n": 15
+  }
+ },
+ "res": [
+  {
+   "world": 0,
+   "shot": 0,
+   "labels": [
+    {
+     "i": 0,
+     "cur": true,
+     "glyphPx": 114,
+     "contrast": 3.82,
+     "contrastMedianBg": 4.06
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 114,
+     "contrast": 2.45,
+     "contrastMedianBg": 2.51
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 2.5,
+     "contrastMedianBg": 2.59
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 2.57,
+     "contrastMedianBg": 2.73
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 91,
+     "contrast": 2.17,
+     "contrastMedianBg": 2.66
+    }
+   ]
+  },
+  {
+   "world": 0,
+   "shot": 1,
+   "labels": [
+    {
+     "i": 0,
+     "cur": true,
+     "glyphPx": 114,
+     "contrast": 3.48,
+     "contrastMedianBg": 3.76
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 113,
+     "contrast": 2.33,
+     "contrastMedianBg": 2.39
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 120,
+     "contrast": 2.36,
+     "contrastMedianBg": 2.46
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 133,
+     "contrast": 2.43,
+     "contrastMedianBg": 2.62
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 1.9,
+     "contrastMedianBg": 2.45
+    }
+   ]
+  },
+  {
+   "world": 0,
+   "shot": 2,
+   "labels": [
+    {
+     "i": 0,
+     "cur": true,
+     "glyphPx": 114,
+     "contrast": 3.24,
+     "contrastMedianBg": 3.52
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 113,
+     "contrast": 2.15,
+     "contrastMedianBg": 2.22
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 2.19,
+     "contrastMedianBg": 2.29
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 2.29,
+     "contrastMedianBg": 2.51
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 1.73,
+     "contrastMedianBg": 2.27
+    }
+   ]
+  },
+  {
+   "world": 1,
+   "shot": 0,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 1.96,
+     "contrastMedianBg": 2.15
+    },
+    {
+     "i": 1,
+     "cur": true,
+     "glyphPx": 145,
+     "contrast": 2.45,
+     "contrastMedianBg": 2.58
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 1.79,
+     "contrastMedianBg": 2.39
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 2.02,
+     "contrastMedianBg": 2.42
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 1.57,
+     "contrastMedianBg": 2.15
+    }
+   ]
+  },
+  {
+   "world": 1,
+   "shot": 1,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 1.98,
+     "contrastMedianBg": 2.41
+    },
+    {
+     "i": 1,
+     "cur": true,
+     "glyphPx": 145,
+     "contrast": 2.5,
+     "contrastMedianBg": 2.71
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 2.27,
+     "contrastMedianBg": 2.37
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 133,
+     "contrast": 1.83,
+     "contrastMedianBg": 2.24
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 1.81,
+     "contrastMedianBg": 2.28
+    }
+   ]
+  },
+  {
+   "world": 1,
+   "shot": 2,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 2.63,
+     "contrastMedianBg": 2.76
+    },
+    {
+     "i": 1,
+     "cur": true,
+     "glyphPx": 145,
+     "contrast": 3.57,
+     "contrastMedianBg": 4.12
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 2.62,
+     "contrastMedianBg": 2.77
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 2.68,
+     "contrastMedianBg": 2.8
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 2.54,
+     "contrastMedianBg": 2.93
+    }
+   ]
+  },
+  {
+   "world": 2,
+   "shot": 0,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 1.97,
+     "contrastMedianBg": 2.2
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 113,
+     "contrast": 1.87,
+     "contrastMedianBg": 2.09
+    },
+    {
+     "i": 2,
+     "cur": true,
+     "glyphPx": 148,
+     "contrast": 2.8,
+     "contrastMedianBg": 3.12
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 2.4,
+     "contrastMedianBg": 2.58
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 1.48,
+     "contrastMedianBg": 2.06
+    }
+   ]
+  },
+  {
+   "world": 2,
+   "shot": 1,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 1.79,
+     "contrastMedianBg": 2
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 114,
+     "contrast": 1.71,
+     "contrastMedianBg": 1.81
+    },
+    {
+     "i": 2,
+     "cur": true,
+     "glyphPx": 149,
+     "contrast": 2.18,
+     "contrastMedianBg": 2.38
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 2.03,
+     "contrastMedianBg": 2.29
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 1.33,
+     "contrastMedianBg": 1.89
+    }
+   ]
+  },
+  {
+   "world": 2,
+   "shot": 2,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 1.76,
+     "contrastMedianBg": 1.98
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 113,
+     "contrast": 1.72,
+     "contrastMedianBg": 1.77
+    },
+    {
+     "i": 2,
+     "cur": true,
+     "glyphPx": 148,
+     "contrast": 2.04,
+     "contrastMedianBg": 2.17
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 133,
+     "contrast": 1.86,
+     "contrastMedianBg": 2.15
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 1.27,
+     "contrastMedianBg": 1.82
+    }
+   ]
+  },
+  {
+   "world": 3,
+   "shot": 0,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 2.59,
+     "contrastMedianBg": 2.61
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 114,
+     "contrast": 2.61,
+     "contrastMedianBg": 2.63
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 120,
+     "contrast": 2.78,
+     "contrastMedianBg": 2.79
+    },
+    {
+     "i": 3,
+     "cur": true,
+     "glyphPx": 162,
+     "contrast": 4.75,
+     "contrastMedianBg": 4.79
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 91,
+     "contrast": 2.81,
+     "contrastMedianBg": 2.83
+    }
+   ]
+  },
+  {
+   "world": 3,
+   "shot": 1,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 2.59,
+     "contrastMedianBg": 2.61
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 115,
+     "contrast": 2.61,
+     "contrastMedianBg": 2.63
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 2.73,
+     "contrastMedianBg": 2.75
+    },
+    {
+     "i": 3,
+     "cur": true,
+     "glyphPx": 161,
+     "contrast": 4.75,
+     "contrastMedianBg": 4.8
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 2.82,
+     "contrastMedianBg": 2.85
+    }
+   ]
+  },
+  {
+   "world": 3,
+   "shot": 2,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 2.63,
+     "contrastMedianBg": 2.66
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 114,
+     "contrast": 2.64,
+     "contrastMedianBg": 2.67
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 2.77,
+     "contrastMedianBg": 2.79
+    },
+    {
+     "i": 3,
+     "cur": true,
+     "glyphPx": 161,
+     "contrast": 4.62,
+     "contrastMedianBg": 4.83
+    },
+    {
+     "i": 4,
+     "cur": false,
+     "glyphPx": 93,
+     "contrast": 2.81,
+     "contrastMedianBg": 2.87
+    }
+   ]
+  },
+  {
+   "world": 4,
+   "shot": 0,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 1.29,
+     "contrastMedianBg": 2.85
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 115,
+     "contrast": 1.34,
+     "contrastMedianBg": 2.23
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 120,
+     "contrast": 1.67,
+     "contrastMedianBg": 2.13
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 2.12,
+     "contrastMedianBg": 2.32
+    },
+    {
+     "i": 4,
+     "cur": true,
+     "glyphPx": 116,
+     "contrast": 1.77,
+     "contrastMedianBg": 2.47
+    }
+   ]
+  },
+  {
+   "world": 4,
+   "shot": 1,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 1.75,
+     "contrastMedianBg": 2.39
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 115,
+     "contrast": 1.55,
+     "contrastMedianBg": 1.71
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 1.87,
+     "contrastMedianBg": 2
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 2,
+     "contrastMedianBg": 2.23
+    },
+    {
+     "i": 4,
+     "cur": true,
+     "glyphPx": 115,
+     "contrast": 1.73,
+     "contrastMedianBg": 2.5
+    }
+   ]
+  },
+  {
+   "world": 4,
+   "shot": 2,
+   "labels": [
+    {
+     "i": 0,
+     "cur": false,
+     "glyphPx": 97,
+     "contrast": 1.6,
+     "contrastMedianBg": 2.09
+    },
+    {
+     "i": 1,
+     "cur": false,
+     "glyphPx": 113,
+     "contrast": 1.12,
+     "contrastMedianBg": 1.79
+    },
+    {
+     "i": 2,
+     "cur": false,
+     "glyphPx": 121,
+     "contrast": 1.84,
+     "contrastMedianBg": 1.92
+    },
+    {
+     "i": 3,
+     "cur": false,
+     "glyphPx": 134,
+     "contrast": 1.92,
+     "contrastMedianBg": 2.16
+    },
+    {
+     "i": 4,
+     "cur": true,
+     "glyphPx": 115,
+     "contrast": 1.4,
+     "contrastMedianBg": 2.53
+    }
+   ]
+  }
+ ]
+}

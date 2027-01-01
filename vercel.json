@@ -2,7 +2,15 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/jatin-portfolio-final-v3.2.html"
+      "destination": "/jatin-portfolio-final-v3.3.html"
+    },
+    {
+      "source": "/cv/Jatin_Shinde_International_CV.pdf",
+      "destination": "https://pub-88341f47988743aba3154d2af5c6327e.r2.dev/CV/Jatin_Shinde_International_CV.pdf"
+    },
+    {
+      "source": "/cv/creative/Jatin-Shinde-CV.pdf",
+      "destination": "https://pub-88341f47988743aba3154d2af5c6327e.r2.dev/CV/Jatin-Shinde-CV.pdf"
     },
     {
       "source": "/test-mp4",
@@ -65,6 +73,13 @@
       "destination": "/work/aurum.html"
     }
   ],
+  "redirects": [
+    {
+      "source": "/cv/jatin-shinde-cv.pdf",
+      "destination": "/cv/Jatin_Shinde_International_CV.pdf",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -89,15 +104,36 @@
       ]
     },
     {
-      "source": "/cv/(.*)",
+      "source": "/cv/Jatin_Shinde_International_CV.pdf",
       "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Jatin_Shinde_International_CV.pdf\""
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/cv/creative/Jatin-Shinde-CV.pdf",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
         {
           "key": "Content-Disposition",
           "value": "inline; filename=\"Jatin-Shinde-CV.pdf\""
         },
         {
           "key": "Cache-Control",
-          "value": "public, max-age=3600"
+          "value": "public, max-age=300, must-revalidate"
         }
       ]
     },
