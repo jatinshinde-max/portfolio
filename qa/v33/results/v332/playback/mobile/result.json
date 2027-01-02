@@ -1,0 +1,1199 @@
+{
+ "url": "http://127.0.0.1:8770/jatin-portfolio-final-v3.3.2.html",
+ "dev": "mobile",
+ "flags": [],
+ "build": "v3.3.2",
+ "opening": {
+  "loaderMs": 2202,
+  "state0": {
+   "mode": "frames",
+   "src": "",
+   "parked": false,
+   "proven": false,
+   "blocked": false,
+   "error": "",
+   "inView": true,
+   "t": 0,
+   "paused": true,
+   "rate": 1,
+   "plays": 0,
+   "waits": 0,
+   "stalls": 0,
+   "still": false
+  },
+  "window": {
+   "before": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": ""
+    }
+   ],
+   "after": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": ""
+    }
+   ],
+   "delta": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "rate": 1,
+     "dt": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "dropped": 0,
+     "opacity": 1,
+     "cls": ""
+    }
+   ],
+   "files": [
+    "results/v332/playback/mobile/open-00.jpg",
+    "results/v332/playback/mobile/open-01.jpg",
+    "results/v332/playback/mobile/open-02.jpg",
+    "results/v332/playback/mobile/open-03.jpg",
+    "results/v332/playback/mobile/open-04.jpg",
+    "results/v332/playback/mobile/open-05.jpg",
+    "results/v332/playback/mobile/open-06.jpg",
+    "results/v332/playback/mobile/open-07.jpg",
+    "results/v332/playback/mobile/open-08.jpg",
+    "results/v332/playback/mobile/open-09.jpg",
+    "results/v332/playback/mobile/open-10.jpg",
+    "results/v332/playback/mobile/open-11.jpg",
+    "results/v332/playback/mobile/open-12.jpg",
+    "results/v332/playback/mobile/open-13.jpg",
+    "results/v332/playback/mobile/open-14.jpg",
+    "results/v332/playback/mobile/open-15.jpg",
+    "results/v332/playback/mobile/open-16.jpg",
+    "results/v332/playback/mobile/open-17.jpg",
+    "results/v332/playback/mobile/open-18.jpg",
+    "results/v332/playback/mobile/open-19.jpg"
+   ]
+  },
+  "state1": {
+   "mode": "frames",
+   "src": "",
+   "parked": false,
+   "proven": false,
+   "blocked": false,
+   "error": "",
+   "inView": true,
+   "t": 0,
+   "paused": true,
+   "rate": 1,
+   "plays": 0,
+   "waits": 0,
+   "stalls": 0,
+   "still": false
+  },
+  "afterResume": {
+   "before": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": ""
+    }
+   ],
+   "after": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": ""
+    }
+   ],
+   "delta": [
+    {
+     "id": "seq1-video",
+     "src": "",
+     "paused": true,
+     "rate": 1,
+     "dt": 0,
+     "frames": 0,
+     "waits": 0,
+     "stalls": 0,
+     "dropped": 0,
+     "opacity": 1,
+     "cls": ""
+    }
+   ],
+   "files": [
+    "results/v332/playback/mobile/open-resume-00.jpg",
+    "results/v332/playback/mobile/open-resume-01.jpg",
+    "results/v332/playback/mobile/open-resume-02.jpg",
+    "results/v332/playback/mobile/open-resume-03.jpg",
+    "results/v332/playback/mobile/open-resume-04.jpg",
+    "results/v332/playback/mobile/open-resume-05.jpg",
+    "results/v332/playback/mobile/open-resume-06.jpg",
+    "results/v332/playback/mobile/open-resume-07.jpg",
+    "results/v332/playback/mobile/open-resume-08.jpg",
+    "results/v332/playback/mobile/open-resume-09.jpg"
+   ]
+  }
+ },
+ "worlds": [
+  {
+   "i": 0,
+   "name": "Aurum",
+   "firstMotionMs": 246,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": false,
+      "t": 3.3033,
+      "rate": 1,
+      "rs": 4,
+      "frames": 84,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 87,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": false,
+      "t": 7.8495,
+      "rate": 1,
+      "rs": 4,
+      "frames": 197,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 201,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": false,
+      "rate": 1,
+      "dt": 4.55,
+      "frames": 113,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     }
+    ],
+    "files": [
+     "results/v332/playback/mobile/w0-00.jpg",
+     "results/v332/playback/mobile/w0-01.jpg",
+     "results/v332/playback/mobile/w0-02.jpg",
+     "results/v332/playback/mobile/w0-03.jpg",
+     "results/v332/playback/mobile/w0-04.jpg",
+     "results/v332/playback/mobile/w0-05.jpg",
+     "results/v332/playback/mobile/w0-06.jpg",
+     "results/v332/playback/mobile/w0-07.jpg",
+     "results/v332/playback/mobile/w0-08.jpg",
+     "results/v332/playback/mobile/w0-09.jpg",
+     "results/v332/playback/mobile/w0-10.jpg",
+     "results/v332/playback/mobile/w0-11.jpg",
+     "results/v332/playback/mobile/w0-12.jpg",
+     "results/v332/playback/mobile/w0-13.jpg",
+     "results/v332/playback/mobile/w0-14.jpg",
+     "results/v332/playback/mobile/w0-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 0,
+    "top": 0,
+    "proven": true,
+    "src": "world-05-portrait.mp4",
+    "t": 7.85,
+    "paused": false,
+    "poster": false,
+    "err": [],
+    "fellBack": []
+   }
+  },
+  {
+   "i": 1,
+   "name": "Verdant",
+   "firstMotionMs": 213,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-05-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 215,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": false,
+      "t": 0.8849,
+      "rate": 1,
+      "rs": 4,
+      "frames": 22,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 26,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 216,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": false,
+      "t": 5.4649,
+      "rate": 1,
+      "rs": 4,
+      "frames": 136,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 140,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": false,
+      "rate": 1,
+      "dt": 4.58,
+      "frames": 114,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     }
+    ],
+    "files": [
+     "results/v332/playback/mobile/w1-00.jpg",
+     "results/v332/playback/mobile/w1-01.jpg",
+     "results/v332/playback/mobile/w1-02.jpg",
+     "results/v332/playback/mobile/w1-03.jpg",
+     "results/v332/playback/mobile/w1-04.jpg",
+     "results/v332/playback/mobile/w1-05.jpg",
+     "results/v332/playback/mobile/w1-06.jpg",
+     "results/v332/playback/mobile/w1-07.jpg",
+     "results/v332/playback/mobile/w1-08.jpg",
+     "results/v332/playback/mobile/w1-09.jpg",
+     "results/v332/playback/mobile/w1-10.jpg",
+     "results/v332/playback/mobile/w1-11.jpg",
+     "results/v332/playback/mobile/w1-12.jpg",
+     "results/v332/playback/mobile/w1-13.jpg",
+     "results/v332/playback/mobile/w1-14.jpg",
+     "results/v332/playback/mobile/w1-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 1,
+    "top": 1,
+    "proven": true,
+    "src": "world-03-portrait.mp4",
+    "t": 5.47,
+    "paused": false,
+    "poster": false,
+    "err": [],
+    "fellBack": []
+   }
+  },
+  {
+   "i": 2,
+   "name": "Ashfall",
+   "firstMotionMs": 217,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": false,
+      "t": 0.9572,
+      "rate": 1,
+      "rs": 4,
+      "frames": 239,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 28,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-03-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 155,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": false,
+      "t": 5.4999,
+      "rate": 1,
+      "rs": 4,
+      "frames": 353,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 141,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 4,
+      "frames": 156,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 4,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": false,
+      "rate": 1,
+      "dt": 4.54,
+      "frames": 114,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 1,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     }
+    ],
+    "files": [
+     "results/v332/playback/mobile/w2-00.jpg",
+     "results/v332/playback/mobile/w2-01.jpg",
+     "results/v332/playback/mobile/w2-02.jpg",
+     "results/v332/playback/mobile/w2-03.jpg",
+     "results/v332/playback/mobile/w2-04.jpg",
+     "results/v332/playback/mobile/w2-05.jpg",
+     "results/v332/playback/mobile/w2-06.jpg",
+     "results/v332/playback/mobile/w2-07.jpg",
+     "results/v332/playback/mobile/w2-08.jpg",
+     "results/v332/playback/mobile/w2-09.jpg",
+     "results/v332/playback/mobile/w2-10.jpg",
+     "results/v332/playback/mobile/w2-11.jpg",
+     "results/v332/playback/mobile/w2-12.jpg",
+     "results/v332/playback/mobile/w2-13.jpg",
+     "results/v332/playback/mobile/w2-14.jpg",
+     "results/v332/playback/mobile/w2-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 2,
+    "top": 0,
+    "proven": true,
+    "src": "world-01-portrait.mp4",
+    "t": 5.5,
+    "paused": false,
+    "poster": false,
+    "err": [],
+    "fellBack": []
+   }
+  },
+  {
+   "i": 3,
+   "name": "Luminara",
+   "firstMotionMs": 215,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 371,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": false,
+      "t": 0.9569,
+      "rate": 1,
+      "rs": 4,
+      "frames": 179,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 28,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 371,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": false,
+      "t": 5.5013,
+      "rate": 1,
+      "rs": 4,
+      "frames": 293,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 141,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-01-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": 0,
+      "frames": 0,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 0,
+      "cls": "w-vid"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": false,
+      "rate": 1,
+      "dt": 4.54,
+      "frames": 114,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     }
+    ],
+    "files": [
+     "results/v332/playback/mobile/w3-00.jpg",
+     "results/v332/playback/mobile/w3-01.jpg",
+     "results/v332/playback/mobile/w3-02.jpg",
+     "results/v332/playback/mobile/w3-03.jpg",
+     "results/v332/playback/mobile/w3-04.jpg",
+     "results/v332/playback/mobile/w3-05.jpg",
+     "results/v332/playback/mobile/w3-06.jpg",
+     "results/v332/playback/mobile/w3-07.jpg",
+     "results/v332/playback/mobile/w3-08.jpg",
+     "results/v332/playback/mobile/w3-09.jpg",
+     "results/v332/playback/mobile/w3-10.jpg",
+     "results/v332/playback/mobile/w3-11.jpg",
+     "results/v332/playback/mobile/w3-12.jpg",
+     "results/v332/playback/mobile/w3-13.jpg",
+     "results/v332/playback/mobile/w3-14.jpg",
+     "results/v332/playback/mobile/w3-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 3,
+    "top": 1,
+    "proven": true,
+    "src": "world-02-portrait.mp4",
+    "t": 5.5,
+    "paused": false,
+    "poster": false,
+    "err": [],
+    "fellBack": []
+   }
+  },
+  {
+   "i": 4,
+   "name": "Helios",
+   "firstMotionMs": 199,
+   "window": {
+    "before": [
+     {
+      "id": "w-vid-a",
+      "src": "world-04-portrait.mp4",
+      "paused": false,
+      "t": 0.1225,
+      "rate": 1,
+      "rs": 4,
+      "frames": 375,
+      "waits": 2,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 7,
+      "opacity": 0.00773126,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": false,
+      "t": 6.5052,
+      "rate": 1,
+      "rs": 4,
+      "frames": 318,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 166,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel"
+     }
+    ],
+    "after": [
+     {
+      "id": "w-vid-a",
+      "src": "world-04-portrait.mp4",
+      "paused": false,
+      "t": 4.7356,
+      "rate": 1,
+      "rs": 4,
+      "frames": 487,
+      "waits": 2,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 2,
+      "total": 122,
+      "opacity": 1,
+      "vis": "visible",
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "t": 0,
+      "rate": 1,
+      "rs": 0,
+      "frames": 328,
+      "waits": 1,
+      "stalls": 0,
+      "errors": 0,
+      "dropped": 0,
+      "total": 0,
+      "opacity": 0,
+      "vis": "visible",
+      "cls": "w-vid"
+     }
+    ],
+    "delta": [
+     {
+      "id": "w-vid-a",
+      "src": "world-04-portrait.mp4",
+      "paused": false,
+      "rate": 1,
+      "dt": 4.61,
+      "frames": 112,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": 0,
+      "opacity": 1,
+      "cls": "w-vid sel top"
+     },
+     {
+      "id": "w-vid-b",
+      "src": "world-02-portrait.mp4",
+      "paused": true,
+      "rate": 1,
+      "dt": -6.51,
+      "frames": 10,
+      "waits": 0,
+      "stalls": 0,
+      "dropped": -2,
+      "opacity": 0,
+      "cls": "w-vid"
+     }
+    ],
+    "files": [
+     "results/v332/playback/mobile/w4-00.jpg",
+     "results/v332/playback/mobile/w4-01.jpg",
+     "results/v332/playback/mobile/w4-02.jpg",
+     "results/v332/playback/mobile/w4-03.jpg",
+     "results/v332/playback/mobile/w4-04.jpg",
+     "results/v332/playback/mobile/w4-05.jpg",
+     "results/v332/playback/mobile/w4-06.jpg",
+     "results/v332/playback/mobile/w4-07.jpg",
+     "results/v332/playback/mobile/w4-08.jpg",
+     "results/v332/playback/mobile/w4-09.jpg",
+     "results/v332/playback/mobile/w4-10.jpg",
+     "results/v332/playback/mobile/w4-11.jpg",
+     "results/v332/playback/mobile/w4-12.jpg",
+     "results/v332/playback/mobile/w4-13.jpg",
+     "results/v332/playback/mobile/w4-14.jpg",
+     "results/v332/playback/mobile/w4-15.jpg"
+    ]
+   },
+   "state": {
+    "cur": 4,
+    "top": 0,
+    "proven": true,
+    "src": "world-04-portrait.mp4",
+    "t": 4.74,
+    "paused": false,
+    "poster": false,
+    "err": [],
+    "fellBack": []
+   }
+  }
+ ],
+ "errors": [],
+ "rapid": {
+  "expect": 3,
+  "name": "Luminara",
+  "window": {
+   "before": [
+    {
+     "id": "w-vid-a",
+     "src": "world-02-portrait.mp4",
+     "paused": false,
+     "t": 4.0752,
+     "rate": 1,
+     "rs": 4,
+     "frames": 605,
+     "waits": 5,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 3,
+     "total": 106,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": "w-vid sel top"
+    },
+    {
+     "id": "w-vid-b",
+     "src": "world-04-portrait.mp4",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 0,
+     "frames": 359,
+     "waits": 4,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 0,
+     "opacity": 0,
+     "vis": "visible",
+     "cls": "w-vid"
+    }
+   ],
+   "after": [
+    {
+     "id": "w-vid-a",
+     "src": "world-02-portrait.mp4",
+     "paused": false,
+     "t": 7.4803,
+     "rate": 1,
+     "rs": 4,
+     "frames": 690,
+     "waits": 5,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 3,
+     "total": 191,
+     "opacity": 1,
+     "vis": "visible",
+     "cls": "w-vid sel top"
+    },
+    {
+     "id": "w-vid-b",
+     "src": "world-04-portrait.mp4",
+     "paused": true,
+     "t": 0,
+     "rate": 1,
+     "rs": 4,
+     "frames": 360,
+     "waits": 4,
+     "stalls": 0,
+     "errors": 0,
+     "dropped": 0,
+     "total": 4,
+     "opacity": 0,
+     "vis": "visible",
+     "cls": "w-vid"
+    }
+   ],
+   "delta": [
+    {
+     "id": "w-vid-a",
+     "src": "world-02-portrait.mp4",
+     "paused": false,
+     "rate": 1,
+     "dt": 3.41,
+     "frames": 85,
+     "waits": 0,
+     "stalls": 0,
+     "dropped": 0,
+     "opacity": 1,
+     "cls": "w-vid sel top"
+    },
+    {
+     "id": "w-vid-b",
+     "src": "world-04-portrait.mp4",
+     "paused": true,
+     "rate": 1,
+     "dt": 0,
+     "frames": 1,
+     "waits": 0,
+     "stalls": 0,
+     "dropped": 0,
+     "opacity": 0,
+     "cls": "w-vid"
+    }
+   ],
+   "files": [
+    "results/v332/playback/mobile/rapid-00.jpg",
+    "results/v332/playback/mobile/rapid-01.jpg",
+    "results/v332/playback/mobile/rapid-02.jpg",
+    "results/v332/playback/mobile/rapid-03.jpg",
+    "results/v332/playback/mobile/rapid-04.jpg",
+    "results/v332/playback/mobile/rapid-05.jpg",
+    "results/v332/playback/mobile/rapid-06.jpg",
+    "results/v332/playback/mobile/rapid-07.jpg",
+    "results/v332/playback/mobile/rapid-08.jpg",
+    "results/v332/playback/mobile/rapid-09.jpg",
+    "results/v332/playback/mobile/rapid-10.jpg",
+    "results/v332/playback/mobile/rapid-11.jpg"
+   ]
+  },
+  "state": {
+   "cur": 3,
+   "motion": "smooth",
+   "kind": "portrait",
+   "top": 0,
+   "proven": true,
+   "blocked": false,
+   "rate": 1,
+   "slotWorld": [
+    3,
+    4
+   ],
+   "src": "world-02-portrait.mp4",
+   "t": 7.48,
+   "paused": false,
+   "poster": false,
+   "err": [],
+   "fellBack": [],
+   "waits": 5,
+   "stalls": 0,
+   "log": [
+    {
+     "to": "Luminara",
+     "t": 45300,
+     "holdMs": 112,
+     "result": "playing",
+     "playingMs": 112
+    },
+    {
+     "to": "Aurum",
+     "t": 45150
+    },
+    {
+     "to": "Helios",
+     "t": 45002,
+     "holdMs": 111,
+     "result": "playing",
+     "playingMs": 111
+    },
+    {
+     "to": "Ashfall",
+     "t": 44853,
+     "holdMs": 143,
+     "result": "playing",
+     "playingMs": 143
+    },
+    {
+     "to": "Luminara",
+     "t": 44701,
+     "holdMs": 112,
+     "result": "playing",
+     "playingMs": 112
+    },
+    {
+     "to": "Verdant",
+     "t": 44551
+    },
+    {
+     "to": "Helios",
+     "t": 38935,
+     "holdMs": 911,
+     "result": "playing",
+     "playingMs": 911
+    },
+    {
+     "to": "Luminara",
+     "t": 33385,
+     "holdMs": 111,
+     "result": "playing",
+     "playingMs": 111
+    },
+    {
+     "to": "Ashfall",
+     "t": 27820,
+     "holdMs": 110,
+     "result": "playing",
+     "playingMs": 110
+    },
+    {
+     "to": "Verdant",
+     "t": 22219,
+     "holdMs": 161,
+     "result": "playing",
+     "playingMs": 162
+    }
+   ]
+  }
+ },
+ "offscreen": [
+  {
+   "id": "w-vid-a",
+   "paused": true
+  },
+  {
+   "id": "w-vid-b",
+   "paused": true
+  }
+ ],
+ "backOnScreen": {
+  "before": [
+   {
+    "id": "w-vid-a",
+    "src": "world-02-portrait.mp4",
+    "paused": false,
+    "t": 10.476,
+    "rate": 1,
+    "rs": 4,
+    "frames": 766,
+    "waits": 5,
+    "stalls": 0,
+    "errors": 0,
+    "dropped": 3,
+    "total": 266,
+    "opacity": 1,
+    "vis": "visible",
+    "cls": "w-vid sel top"
+   },
+   {
+    "id": "w-vid-b",
+    "src": "world-04-portrait.mp4",
+    "paused": true,
+    "t": 0,
+    "rate": 1,
+    "rs": 4,
+    "frames": 360,
+    "waits": 4,
+    "stalls": 0,
+    "errors": 0,
+    "dropped": 0,
+    "total": 4,
+    "opacity": 0,
+    "vis": "visible",
+    "cls": "w-vid"
+   }
+  ],
+  "after": [
+   {
+    "id": "w-vid-a",
+    "src": "world-02-portrait.mp4",
+    "paused": false,
+    "t": 13.3147,
+    "rate": 1,
+    "rs": 4,
+    "frames": 836,
+    "waits": 5,
+    "stalls": 0,
+    "errors": 0,
+    "dropped": 3,
+    "total": 337,
+    "opacity": 1,
+    "vis": "visible",
+    "cls": "w-vid sel top"
+   },
+   {
+    "id": "w-vid-b",
+    "src": "world-04-portrait.mp4",
+    "paused": true,
+    "t": 0,
+    "rate": 1,
+    "rs": 4,
+    "frames": 360,
+    "waits": 4,
+    "stalls": 0,
+    "errors": 0,
+    "dropped": 0,
+    "total": 4,
+    "opacity": 0,
+    "vis": "visible",
+    "cls": "w-vid"
+   }
+  ],
+  "delta": [
+   {
+    "id": "w-vid-a",
+    "src": "world-02-portrait.mp4",
+    "paused": false,
+    "rate": 1,
+    "dt": 2.84,
+    "frames": 70,
+    "waits": 0,
+    "stalls": 0,
+    "dropped": 0,
+    "opacity": 1,
+    "cls": "w-vid sel top"
+   },
+   {
+    "id": "w-vid-b",
+    "src": "world-04-portrait.mp4",
+    "paused": true,
+    "rate": 1,
+    "dt": 0,
+    "frames": 0,
+    "waits": 0,
+    "stalls": 0,
+    "dropped": 0,
+    "opacity": 0,
+    "cls": "w-vid"
+   }
+  ],
+  "files": [
+   "results/v332/playback/mobile/back-00.jpg",
+   "results/v332/playback/mobile/back-01.jpg",
+   "results/v332/playback/mobile/back-02.jpg",
+   "results/v332/playback/mobile/back-03.jpg",
+   "results/v332/playback/mobile/back-04.jpg",
+   "results/v332/playback/mobile/back-05.jpg",
+   "results/v332/playback/mobile/back-06.jpg",
+   "results/v332/playback/mobile/back-07.jpg",
+   "results/v332/playback/mobile/back-08.jpg",
+   "results/v332/playback/mobile/back-09.jpg"
+  ]
+ }
+}

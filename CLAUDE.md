@@ -306,4 +306,14 @@ D:\portfolio\
   - noindex on legacy test routes. Commercial desktop pin causes scroll-time CLS (pre-existing), left for post-launch.
   - R2 upload not done (no Cloudflare access): checksums in qa/v33/media.md.
   - Report: jatin-portfolio-final-v3.3.1-report.md. QA: qa/v33/results/v331/. Rollback: dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe.
-- [ ] Next: Jatin tests v3.3.1 on iPhone and desktop → approves → promote dpl_26gnBbcYhghJ8uW4GsyRtCkztizn (or a later READY deployment of the branch) to production
+- [02/01/2027] v3.3.2 (jatin-portfolio-final-v3.3.2.html, built by tools/v332/build.py from v3.3.1), now served at / on the preview.
+  v3.3.1 was not promoted: on iPhone the Opening played like a video and the text took too much room. All earlier builds kept.
+  - Touch devices: the Opening is scrubbed by scroll, both ways, from 240 WebP frames drawn to a canvas (tools/v332/opening-frames.js).
+    Portrait 608x1080 (10.8 MB) and landscape 1280x720 (6.3 MB) in assets/media/v332, same-origin. No autoplay.
+    Still image until the first frame; tap-to-play film only if frames fail; reduced motion = still.
+    Frames load only while the Opening fills the screen, and leaving cancels requests in flight.
+  - Phone Opening text block about 33% shorter (≤700px only). Desktop unchanged (v3 scrub of Sequence1.mp4).
+  - Claude Chrome extension not usable from this cloud session (no computer attached). QA in headless Chromium, Firefox and WebKit,
+    no physical devices. Recording: qa/v33/results/v332/opening-mobile-scrub.mp4.
+  - Report: jatin-portfolio-final-v3.3.2-report.md. Preview dpl_3da7Y7Jck1v1p5BiQTx2EzuhMihp (c755475). Rollback: dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe.
+- [ ] Next: Jatin tests v3.3.2 on iPhone and desktop → approves → promote dpl_3da7Y7Jck1v1p5BiQTx2EzuhMihp (or a later READY deployment of the branch) to production

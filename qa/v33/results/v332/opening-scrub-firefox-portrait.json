@@ -1,0 +1,140 @@
+{
+ "browser": "firefox",
+ "orient": "portrait",
+ "steps": [
+  {
+   "at": 0.1,
+   "y": 253,
+   "expect": 24,
+   "drawn": 24,
+   "drawnAfterIdle": 24,
+   "luma": 23.6
+  },
+  {
+   "at": 0.25,
+   "y": 633,
+   "expect": 60,
+   "drawn": 60,
+   "drawnAfterIdle": 60,
+   "luma": 26.2
+  },
+  {
+   "at": 0.5,
+   "y": 1266,
+   "expect": 120,
+   "drawn": 120,
+   "drawnAfterIdle": 120,
+   "luma": 32.5
+  },
+  {
+   "at": 0.75,
+   "y": 1899,
+   "expect": 179,
+   "drawn": 179,
+   "drawnAfterIdle": 179,
+   "luma": 38.2
+  },
+  {
+   "at": 0.95,
+   "y": 2405,
+   "expect": 227,
+   "drawn": 227,
+   "drawnAfterIdle": 227,
+   "luma": 43.5
+  },
+  {
+   "at": 0.6,
+   "y": 1519,
+   "expect": 143,
+   "drawn": 143,
+   "drawnAfterIdle": 143,
+   "luma": 33.7
+  },
+  {
+   "at": 0.3,
+   "y": 760,
+   "expect": 72,
+   "drawn": 72,
+   "drawnAfterIdle": 72,
+   "luma": 28.1
+  },
+  {
+   "at": 0.05,
+   "y": 127,
+   "expect": 12,
+   "drawn": 12,
+   "drawnAfterIdle": 12,
+   "luma": 23.1
+  }
+ ],
+ "start": {
+  "set": "p",
+  "drawn": 0,
+  "target": 0,
+  "progress": 0,
+  "loaded": 240,
+  "queued": 0,
+  "inflight": 0,
+  "ready": true,
+  "fellBack": false,
+  "inView": true,
+  "near": true,
+  "still": false,
+  "y": 0,
+  "vsrc": null,
+  "mode": "frames"
+ },
+ "startLuma": 23.1,
+ "idle3s": {
+  "set": "p",
+  "drawn": 0,
+  "target": 0,
+  "progress": 0,
+  "loaded": 240,
+  "queued": 0,
+  "inflight": 0,
+  "ready": true,
+  "fellBack": false,
+  "inView": true,
+  "near": true,
+  "still": false,
+  "y": 0,
+  "vsrc": null,
+  "mode": "frames"
+ },
+ "loadedAfter": 240,
+ "span": 2532,
+ "pass": {
+  "noAutoplay": true,
+  "noVideo": true,
+  "follows": true,
+  "staysWhenStopped": true,
+  "reverses": true,
+  "notBlack": true,
+  "stillHidden": true,
+  "noErrors": true
+ },
+ "maxInflight": 6,
+ "frameRequests": 240,
+ "mp4": [
+  "MP4 world-05-portrait.mp4"
+ ],
+ "errors": [],
+ "atWorlds": {
+  "set": "p",
+  "drawn": 239,
+  "target": 239,
+  "progress": 1,
+  "loaded": 240,
+  "queued": 0,
+  "inflight": 0,
+  "ready": true,
+  "fellBack": false,
+  "inView": true,
+  "near": false,
+  "still": false,
+  "y": 3376,
+  "vsrc": null,
+  "mode": "frames"
+ }
+}

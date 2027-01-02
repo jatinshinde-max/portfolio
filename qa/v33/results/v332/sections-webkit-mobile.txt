@@ -1,0 +1,449 @@
+{
+ "mode": "mobile",
+ "checks": {
+  "02: 14 comparisons reached": {
+   "pass": true,
+   "info": 14
+  },
+  "02: all images loaded": {
+   "pass": true,
+   "info": []
+  },
+  "02: drag moves every divider": {
+   "pass": true,
+   "info": [
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ],
+    [
+     50,
+     25
+    ]
+   ]
+  },
+  "02: arrow key moves every divider": {
+   "pass": true,
+   "info": [
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ]
+   ]
+  },
+  "03: all 11 films play in the viewer": {
+   "pass": false,
+   "info": [
+    [
+     "01 / 11",
+     "Chocolate Bar",
+     -2.16
+    ],
+    [
+     "02 / 11",
+     "Earbuds",
+     -1.54
+    ],
+    [
+     "03 / 11",
+     "Facewash",
+     -1.26
+    ],
+    [
+     "04 / 11",
+     "Pepsi",
+     1.5
+    ],
+    [
+     "05 / 11",
+     "Serum",
+     1.5
+    ],
+    [
+     "06 / 11",
+     "Shoe",
+     1.5
+    ],
+    [
+     "07 / 11",
+     "Smart Watch",
+     1.5
+    ],
+    [
+     "08 / 11",
+     "911 Commercial",
+     1.5
+    ],
+    [
+     "09 / 11",
+     "Moisturizer & Cleanser",
+     1.5
+    ],
+    [
+     "10 / 11",
+     "RR Ad",
+     -0.71
+    ],
+    [
+     "11 / 11",
+     "Commercial Reel",
+     1.5
+    ]
+   ]
+  },
+  "03: viewer pause / resume": {
+   "pass": true,
+   "info": {
+    "i": 0,
+    "title": "Chocolate Bar",
+    "count": "01 / 11",
+    "w": 608,
+    "advanced": -2.16,
+    "pausedByButton": true,
+    "resumed": true,
+    "soundDisabled": true
+   }
+  },
+  "03: sound toggle on a film with audio": {
+   "pass": true,
+   "info": [
+    "911 Commercial",
+    false,
+    true,
+    "Sound off"
+   ]
+  },
+  "03: films without audio show a disabled sound control": {
+   "pass": true,
+   "info": [
+    [
+     "Chocolate Bar",
+     "no audio"
+    ],
+    [
+     "Earbuds",
+     "no audio"
+    ],
+    [
+     "Facewash",
+     "no audio"
+    ],
+    [
+     "Pepsi",
+     "no audio"
+    ],
+    [
+     "Serum",
+     "no audio"
+    ],
+    [
+     "Shoe",
+     "no audio"
+    ],
+    [
+     "Smart Watch",
+     "no audio"
+    ],
+    [
+     "911 Commercial",
+     "audio"
+    ],
+    [
+     "Moisturizer & Cleanser",
+     "audio"
+    ],
+    [
+     "RR Ad",
+     "audio"
+    ],
+    [
+     "Commercial Reel",
+     "audio"
+    ]
+   ]
+  },
+  "03: Esc closes and releases the video": {
+   "pass": true
+  },
+  "03: 11 distinct titles": {
+   "pass": true,
+   "info": [
+    "Chocolate Bar",
+    "Earbuds",
+    "Facewash",
+    "Pepsi",
+    "Serum",
+    "Shoe",
+    "Smart Watch",
+    "911 Commercial",
+    "Moisturizer & Cleanser",
+    "RR Ad",
+    "Commercial Reel"
+   ]
+  },
+  "05: demo generates copy": {
+   "pass": true,
+   "info": {
+    "text": 150,
+    "sim": true,
+    "ext": false
+   }
+  },
+  "05: demo labelled simulated": {
+   "pass": true
+  },
+  "05: no private implementation details": {
+   "pass": true
+  },
+  "06: Selected 12 / All 57 / Renders 13": {
+   "pass": true,
+   "info": {
+    "sel": {
+     "n": 12,
+     "label": "12 selected of 57"
+    },
+    "all": {
+     "n": 57,
+     "label": "57 works"
+    },
+    "ren": {
+     "n": 13,
+     "label": "13 works"
+    }
+   }
+  },
+  "07: JON renders": {
+   "pass": true,
+   "info": {
+    "canvas": true,
+    "fallback": false,
+    "load": "Loading JON"
+   }
+  },
+  "08: copy address": {
+   "pass": true,
+   "info": {
+    "clip": "",
+    "status": "Copied"
+   }
+  },
+  "08: LinkedIn opens in a new tab with noopener": {
+   "pass": true,
+   "info": [
+    {
+     "h": "https://www.linkedin.com/in/jatin-shinde-202b671a9",
+     "t": "_blank",
+     "rel": "noopener",
+     "dl": null
+    },
+    {
+     "h": "https://www.linkedin.com/in/jatin-shinde-202b671a9",
+     "t": "_blank",
+     "rel": "noopener",
+     "dl": null
+    }
+   ]
+  },
+  "08: all general CV links → International CV": {
+   "pass": true,
+   "info": [
+    {
+     "h": "/cv/Jatin_Shinde_International_CV.pdf",
+     "dl": "Jatin_Shinde_International_CV.pdf",
+     "t": "Download CV ↓",
+     "in": "index"
+    },
+    {
+     "h": "/cv/Jatin_Shinde_International_CV.pdf",
+     "dl": "Jatin_Shinde_International_CV.pdf",
+     "t": "Download CV ↓",
+     "in": "about"
+    },
+    {
+     "h": "/cv/Jatin_Shinde_International_CV.pdf",
+     "dl": "Jatin_Shinde_International_CV.pdf",
+     "t": "Download CV ↓",
+     "in": "contact"
+    },
+    {
+     "h": "/cv/Jatin_Shinde_International_CV.pdf",
+     "dl": "Jatin_Shinde_International_CV.pdf",
+     "t": "CV",
+     "in": "NAV"
+    }
+   ]
+  },
+  "08: one Creative CV button, in Contact": {
+   "pass": true,
+   "info": [
+    {
+     "h": "/cv/creative/Jatin-Shinde-CV.pdf",
+     "dl": "Jatin-Shinde-CV.pdf",
+     "t": "Creative CV ↓",
+     "inContact": true
+    }
+   ]
+  },
+  "08: no obsolete CV anywhere; only the two CV URLs linked": {
+   "pass": true,
+   "info": [
+    "/cv/Jatin_Shinde_International_CV.pdf",
+    "/cv/Jatin_Shinde_International_CV.pdf",
+    "/cv/Jatin_Shinde_International_CV.pdf",
+    "/cv/creative/Jatin-Shinde-CV.pdf",
+    "/cv/Jatin_Shinde_International_CV.pdf"
+   ]
+  },
+  "08: PDFs not fetched until asked for": {
+   "pass": true,
+   "info": 0
+  },
+  "08: intl CV: 200, application/pdf, exact bytes": {
+   "pass": true,
+   "info": {
+    "s": 200,
+    "type": "application/pdf",
+    "disp": null,
+    "n": 94943,
+    "magic": "%PDF-",
+    "sha": "0876e0fd21ae5f2b2cd9fe5c2ce8bac1b6440c525ac768516275d8c84108d32b"
+   }
+  },
+  "08: crea CV: 200, application/pdf, exact bytes": {
+   "pass": true,
+   "info": {
+    "s": 200,
+    "type": "application/pdf",
+    "disp": null,
+    "n": 4010165,
+    "magic": "%PDF-",
+    "sha": "86cde7d8d9101dca9797624fe8db9a98a971f1282671cec6a8ff66feb05d3f71"
+   }
+  },
+  "08: clicking intl CV downloads Jatin_Shinde_International_CV.pdf": {
+   "pass": true,
+   "info": {
+    "name": "Jatin_Shinde_International_CV.pdf",
+    "sz": 94943
+   }
+  },
+  "08: clicking crea CV downloads Jatin-Shinde-CV.pdf": {
+   "pass": true,
+   "info": {
+    "name": "Jatin-Shinde-CV.pdf",
+    "sz": 4010165
+   }
+  },
+  "08: footer present, no phone number on the page": {
+   "pass": true,
+   "info": {
+    "text": "© 2026 Jatin Shinde\nEMAIL\nLINKEDIN\nCV",
+    "phone": false
+   }
+  }
+ },
+ "errs": [],
+ "fails": [
+  "03: all 11 films play in the viewer"
+ ]
+}

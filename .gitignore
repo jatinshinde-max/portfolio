@@ -12,3 +12,4 @@ __pycache__/
 
 # per-frame playback captures (results JSON is committed)
 qa/v33/results/v331/playback/**/*.jpg
+qa/v33/results/v332/playback/**/*.jpg

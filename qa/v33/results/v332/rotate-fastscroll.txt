@@ -1,0 +1,51 @@
+chromium {
+ "openPortrait": {
+  "mode": "frames",
+  "src": "",
+  "t": 0,
+  "paused": true
+ },
+ "openLandscape": {
+  "mode": "frames",
+  "src": "",
+  "t": 0,
+  "paused": true
+ },
+ "openLandscapeLuma": 18.3,
+ "worldsPortrait": {
+  "cur": 0,
+  "kind": "portrait",
+  "src": "world-05-portrait.mp4",
+  "t": 4.76,
+  "paused": false,
+  "proven": true
+ },
+ "worldsLandscape": {
+  "cur": 0,
+  "kind": "landscape",
+  "src": "world-05-720.mp4",
+  "t": 2.6,
+  "paused": false,
+  "proven": true
+ },
+ "worldsLandscapeLuma": 71.9,
+ "worldsLandscapeNext": {
+  "cur": 1,
+  "kind": "landscape",
+  "src": "world-03-720.mp4",
+  "t": 2.94,
+  "paused": false,
+  "proven": true
+ },
+ "rotErrs": [],
+ "fastDownY": 20829,
+ "H": 21729,
+ "fastUpY": 0,
+ "topOpening": {
+  "mode": "scrub",
+  "t": 0,
+  "src": "Sequence1.mp4"
+ },
+ "topLuma": 15.8,
+ "fastErrs": []
+}
