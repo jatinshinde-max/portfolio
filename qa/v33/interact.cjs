@@ -41,6 +41,7 @@ const ok = (k, v, info) => { R.checks[k] = { pass: !!v, ...(info !== undefined ?
     { const seq = reqs.some(r => /Sequence1\.mp4/.test(r.u)), jsd = reqs.some(r => /cdn\.jsdelivr\.net.*opening-(portrait|720)\.mp4/.test(r.u));
       if (MODE === 'reduced') ok('reduced motion: no Opening video requested', !seq && !jsd);
       else if (MODE === 'desktop') ok('Opening scrubs the v3 source', seq && !jsd);
+      else if (R.opening.mode === 'frames') ok('phone Opening scrubs frames, no film requested (v3.3.2)', !jsd && !seq && reqs.some(r => /v332\/o[pl]\/f001\.webp/.test(r.u)));
       else ok('phone Opening plays the light derivative', jsd && !seq); }
 
     // Worlds: order + keyboard

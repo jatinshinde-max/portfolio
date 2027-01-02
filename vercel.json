@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/jatin-portfolio-final-v3.3.1.html"
+      "destination": "/jatin-portfolio-final-v3.3.2.html"
     },
     {
       "source": "/cv/Jatin_Shinde_International_CV.pdf",
