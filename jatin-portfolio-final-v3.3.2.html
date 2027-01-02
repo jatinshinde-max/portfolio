@@ -1607,7 +1607,7 @@ window.__site.opening = opening;
 // and 1280×720 for landscape ones. Frame 1 is the still already on screen.
 // Loading: the frame for the current position first, then every 32nd, 16th … frame, so
 // the whole range scrubs early and fills in; six requests at a time; nothing is fetched
-// while the Opening is off screen or the page is hidden. If no frame can be shown, the
+// while the Opening is off screen (or only a sliver of it shows) or the page is hidden. If no frame can be shown, the
 // still stays and the play button offers the film, started only by a tap.
 // Progress uses the sticky stage's height (the large viewport), so Safari's toolbar
 // showing or hiding does not move the picture.
@@ -1620,8 +1620,8 @@ const openingFrames = (() => {
   const SETS = { p: { dir: '/assets/media/v332/op', w: 608, h: 1080 }, l: { dir: '/assets/media/v332/ol', w: 1280, h: 720 } };
   const which = () => innerWidth / innerHeight <= .8 ? 'p' : 'l'; // the still's <picture> rule
   document.documentElement.classList.add('op-frames');
-  let gen = 0, set = '', imgs = [], have = null, queue = [], inflight = 0, count = 0, errors = 0;
-  let drawn = -1, cur = 0, target = 0, ready = false, fellBack = false, inView = true, raf = 0;
+  let gen = 0, set = '', imgs = [], have = null, queue = [], inflight = 0, count = 0, errors = 0, pending = new Map();
+  let drawn = -1, cur = 0, target = 0, ready = false, fellBack = false, inView = true, near = true, raf = 0;
   let span = 1, top0 = 0;
 
   const measure = () => { top0 = wrap.offsetTop; span = Math.max(1, wrap.offsetHeight - sticky.offsetHeight); };
@@ -1636,6 +1636,7 @@ const openingFrames = (() => {
   function use(k) {
     gen++; set = k; const S = SETS[k];
     cv.width = S.w; cv.height = S.h;
+    cancel(false);
     imgs = new Array(N); have = new Uint8Array(N); count = 0; errors = 0; inflight = 0;
     drawn = -1; ready = false; still.classList.remove('off');
     target = cur = progress() * (N - 1);
@@ -1643,25 +1644,30 @@ const openingFrames = (() => {
     pump();
   }
   function pump() {
-    while (inflight < CONC && queue.length && inView && !document.hidden && !fellBack) {
+    while (inflight < CONC && queue.length && near && !document.hidden && !fellBack) {
       const i = queue.shift(); if (!have[i]) load(i);
     }
   }
   function load(i) {
-    const g = gen, im = new Image(); inflight++;
+    const g = gen, im = new Image(); inflight++; pending.set(i, im);
     im.decoding = 'async';
     im.onload = () => {
       if (g !== gen) return;
-      inflight--; have[i] = 1; imgs[i] = im; count++;
+      pending.delete(i); inflight--; have[i] = 1; imgs[i] = im; count++;
       kick(); pump();
     };
     im.onerror = () => {
       if (g !== gen) return;
-      inflight--; errors++;
+      pending.delete(i); inflight--; errors++;
       if (!ready && errors >= 12) return fallback();
       queue.push(i); pump(); // one more try later in the queue
     };
     im.src = `${SETS[set].dir}/f${String(i + 1).padStart(3, '0')}.webp`;
+  }
+  // leaving the Opening cancels the frame requests in flight (they go back to the front of the queue)
+  function cancel(requeue) {
+    for (const [i, im] of pending) { im.onload = im.onerror = null; im.src = ''; if (requeue) queue.unshift(i); }
+    pending.clear(); inflight = 0;
   }
   function nearest(f) {
     if (have[f]) return f;
@@ -1685,7 +1691,7 @@ const openingFrames = (() => {
   }
   function kick() { if (!raf) raf = requestAnimationFrame(step); }
   function fallback() {
-    if (fellBack) return; fellBack = true; queue = [];
+    if (fellBack) return; fellBack = true; cancel(false); queue = [];
     still.classList.remove('off'); btn.hidden = false;
   }
   // the film only when asked for: a tap on the play button
@@ -1702,12 +1708,15 @@ const openingFrames = (() => {
   let rt = 0;
   addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { measure(); if (!fellBack && which() !== set) use(which()); kick(); }, 150); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { pump(); kick(); } });
-  new IntersectionObserver(([e]) => { inView = e.isIntersecting; if (inView) { pump(); kick(); } }, { threshold: 0 }).observe(wrap);
+  // drawing: while any part of the Opening is on screen. Downloads: only while it covers the middle
+  // of the screen, so the last sliver above the Worlds (or an edge touching the viewport) fetches nothing
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; if (inView) kick(); }, { threshold: 0 }).observe(wrap);
+  new IntersectionObserver(([e]) => { near = e.isIntersecting; if (near) pump(); else cancel(true); }, { rootMargin: '-10% 0px -10% 0px', threshold: 0 }).observe(wrap);
   measure(); use(which());
   setTimeout(() => { if (!ready) fallback(); }, 15000);
 
   return {
-    state: () => ({ set, drawn, target: Math.round(target), progress: +progress().toFixed(4), loaded: count, queued: queue.length, inflight, ready, fellBack, inView, still: !still.classList.contains('off') }),
+    state: () => ({ set, drawn, target: Math.round(target), progress: +progress().toFixed(4), loaded: count, queued: queue.length, inflight, ready, fellBack, inView, near, still: !still.classList.contains('off') }),
   };
 })();
 window.__site.openingFrames = openingFrames;
