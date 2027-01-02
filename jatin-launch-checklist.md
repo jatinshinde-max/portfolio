@@ -1,13 +1,14 @@
-# imaginatorstudio.com — Launch Checklist (v3.3.2 candidate; v3.3.1, v3.3, v3.2, v3.1 and v3 kept)
+# imaginatorstudio.com — Launch Checklist (v3.3.2 LIVE since 2 Jan 2027; v3.3.1, v3.3, v3.2, v3.1 and v3 kept)
 
-**Current production (unchanged until you approve)**
-- imaginatorstudio.com is attached to Vercel project **portfolio-p9cf**.
-- It serves production deployment `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe`, built from `main` @ `f28c3fc`. This is the rollback target.
-- DNS is at **Wix**. The apex `A` record already points to Vercel, so **no DNS change is needed to launch**.
+**Production now**
+- imaginatorstudio.com serves **v3.3.2**: deployment `dpl_FUWn43BhkaY8Rkm2efG1TQzRgFin` (project **portfolio-p9cf**, commit `c755475`).
+- **Rollback target:** the previous production `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe` (`main` @ `f28c3fc`), kept.
+- DNS is at **Wix** and was not changed.
+- Post-launch verification: section 8 of `jatin-portfolio-final-v3.3.2-report.md`. Future work: `jatin-post-launch-improvements.md`.
 
 ---
 
-## Before launch (you, about 10 minutes)
+## Before launch (done: approved by Jatin on 2 Jan 2027 after his desktop and iPhone review)
 - [ ] Open the **v3.3.2 preview** on your iPhone and on desktop: `dpl_3da7Y7Jck1v1p5BiQTx2EzuhMihp` (`portfolio-p9cf-94f3k9tbq-jatin-shinde-s-projects.vercel.app`). The 23-hour share link is in the chat, or sign in to Vercel.
 - [ ] **Phone Opening**: the still shows at once. Scroll down slowly: the camera moves forward. Scroll up: it moves back. Stop: it stops (nothing plays on its own). The text block at the bottom is smaller and the artwork has more room. Rotate the phone in the Opening: it keeps its place.
 - [ ] **Desktop Opening**: unchanged; the scroll scrubs it as before.
@@ -20,7 +21,7 @@
 
 Automated QA ran in headless Chromium, Firefox and WebKit. **No physical phone, tablet or Mac was used.** Your check on your own devices is the deciding test.
 
-## Launch (Claude does this after your approval)
+## Launch (done 2 Jan 2027; every check below passed on the public site)
 1. Promote the v3.3.2 deployment to production (Vercel → portfolio-p9cf → Deployments → ⋯ → **Promote to Production**). Any READY deployment of `claude/busy-volta-5rtmib` from `c755475` on has identical site files; later commits change only reports and QA files. The page source carries `data-build="v3.3.2"`.
 2. Verify in an unauthenticated browser, desktop and phone:
    - [ ] `https://imaginatorstudio.com/` serves v3.3.2 over HTTPS with no Vercel login.

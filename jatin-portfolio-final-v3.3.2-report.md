@@ -8,10 +8,11 @@ v3.3.2 = v3.3.1 plus two phone-only corrections to the Opening. The desktop site
 |---|---|
 | v3.3.2 preview | `dpl_3da7Y7Jck1v1p5BiQTx2EzuhMihp` (`portfolio-p9cf-94f3k9tbq-jatin-shinde-s-projects.vercel.app`), built from `c755475`. Later commits change only reports and QA files |
 | Page | `/` serves `jatin-portfolio-final-v3.3.2.html` (`data-build="v3.3.2"`), built by `tools/v332/build.py` from v3.3.1 |
-| Production now (rollback target) | `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe` (`main` @ `f28c3fc`), unchanged |
+| **Production (live since 2 Jan 2027)** | `dpl_FUWn43BhkaY8Rkm2efG1TQzRgFin` at https://imaginatorstudio.com/, a production build of the approved preview (same commit `c755475`) |
+| Rollback target | `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe` (`main` @ `f28c3fc`), the previous production, kept |
 | Earlier candidates kept | v3.3.1 `dpl_26gnBbcYhghJ8uW4GsyRtCkztizn`, and the v3.3.1, v3.3, v3.2, v3.1 and v3 HTML files inside every deployment |
 
-Production is not touched until you approve after checking on your iPhone.
+Launched on 2 Jan 2027 after Jatin's approval (he reviewed the preview on desktop and iPhone). Post-launch verification: section 8.
 
 ## 2. What changed from v3.3.1
 
@@ -112,3 +113,49 @@ Results and scripts: `qa/v33/results/v332/` and `qa/v33/opening-*.cjs`.
 ## 7. Rollback
 - Vercel → portfolio-p9cf → Deployments → `dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe` → ⋯ → **Promote to Production** (or Instant Rollback). This restores the current site within seconds.
 - Inside the v3.3.2 deployment, the v3.3.1 page stays at `/jatin-portfolio-final-v3.3.1.html`. Pointing `/` back at it is a one-line change in `vercel.json`.
+
+## 8. Launch and post-launch verification (2 Jan 2027)
+- **Deployment:**
+  - Jatin approved after reviewing the preview on desktop and iPhone.
+  - Vercel promotes only production builds directly, so a production deployment was built from the approved preview: `dpl_FUWn43BhkaY8Rkm2efG1TQzRgFin`, same commit `c755475`, no site changes.
+  - Vercel attached `imaginatorstudio.com` and `portfolio-p9cf.vercel.app` to it.
+  - No DNS, domain or mail settings were touched.
+- **Public access:**
+  - Checked with no Vercel login and no share link, directly over the internet, with curl and headless browsers.
+  - `https://imaginatorstudio.com/` returns 200 and is byte-identical to `jatin-portfolio-final-v3.3.2.html` (same SHA-1): `data-build="v3.3.2"`, no preview toolbar, no `x-robots-tag`.
+  - HTTPS with `strict-transport-security: max-age=63072000`.
+  - The plain-HTTP redirect could not be tested from this environment, which allows HTTPS only.
+- **SEO and sharing:**
+  - Title, description, canonical `https://imaginatorstudio.com/`, `robots: index,follow`, one JSON-LD block.
+  - `og:title/type/url/image` and `twitter:card summary_large_image`, with image `/assets/v3/og-image.jpg` (200 image/jpeg).
+  - `/robots.txt` (Allow /, sitemap line), `/sitemap.xml` (200 application/xml), `/favicon.svg` (200).
+  - Legacy routes `/v4`, `/type-a`, `/test-seq` carry `x-robots-tag: noindex`. No phone number on the page.
+- **CVs:**
+  - International: 200 `application/pdf`, 94,943 B.
+  - Creative: 200, 4,010,165 B.
+  - Clicking each downloads it under its own file name.
+  - `/cv/jatin-shinde-cv.pdf` redirects (307) to International.
+- **Media:**
+  - Opening frames (`/assets/media/v332/op|ol/`) 200 `image/webp`.
+  - World film range request 206.
+- **Browser tests on the live site** (Chromium, WebKit, Firefox; headless; no physical devices):
+
+  | Test | Result |
+  |---|---|
+  | Phone Opening scroll scrub | Pass in Chromium portrait and landscape and WebKit landscape. One WebKit portrait run showed one step lagging (frame 196, reaching 227 within 1.8 s, all frames loaded); two reruns were clean |
+  | Reduced motion, frames blocked (tap-to-play), desktop scrub | Pass in Chromium and WebKit. On a throttled 1.6 Mb/s connection the first frame appears at 3.3 s |
+  | Interaction suite on `/` | 21/21 desktop (scroll scrub of `Sequence1.mp4`), 20/20 phone portrait, 20/20 phone landscape (frames, no film). Covers Worlds order and navigation, both skip buttons, Commercial, the ComfyUI lab, the Salamander 360° viewer (loads only at 04, released and rebuilt), Archive, Index and Return to the beginning |
+  | Section sweep | Chromium desktop and phone 26/26: Before/After sliders, 11 films and viewer controls, 05 simulated demo, Archive counts, JON, copy address, LinkedIn, both CVs, footer |
+  | Worlds | All five smooth (rate 1) in Chromium desktop, Chromium phone and WebKit phone. Crossfades as in v3.3.1: no black frame; the Ashfall→Luminara dip is Luminara's own dark first frame |
+  | Health | 0 console errors and 0 failed requests in Chromium desktop, Chromium phone and WebKit phone. Phone CLS 0.013 and 0. Desktop 1.87 from the Commercial pin (known) |
+
+- **Commercial films in WebKit (non-critical):**
+  - The WebKit section sweep failed "all 11 films play": one or two films read negative progress.
+  - A playhead trace (`qa/v33/film-trace.cjs`) shows the Linux WebKit media engine sometimes restarts a film near 0 s once in the first 2–3 s, then keeps playing. Affected: Pepsi and RR Ad in one run, Earbuds and Facewash in others.
+  - Chromium and Firefox play all 11 forward with no jumps.
+  - The viewer code is identical to v3.3.1, where the same one-off appeared once (Smart Watch), so this is not a regression.
+  - Real Safari uses a different media engine (AVFoundation). Confirm on the iPhone that films don't restart a second or two after opening.
+- **Result:** no critical regression, so no rollback.
+- **Environment:** to test the public site, this session's environment was given access to `imaginatorstudio.com`.
+- **Results:** `qa/v33/results/v332/production/`. Future work: `jatin-post-launch-improvements.md`.
+

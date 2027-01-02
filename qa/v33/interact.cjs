@@ -29,7 +29,7 @@ const ok = (k, v, info) => { R.checks[k] = { pass: !!v, ...(info !== undefined ?
   const topOf = sel => p.evaluate(s => Math.round(document.querySelector(s).getBoundingClientRect().top + scrollY), sel);
   const chapter = () => p.evaluate(() => document.querySelector('#hud-chapter .hc-txt').textContent);
   try {
-    await p.goto('http://localhost:8770/' + PAGE, { waitUntil: 'domcontentloaded' });
+    await p.goto((process.env.BASE || 'http://localhost:8770/') + PAGE, { waitUntil: 'domcontentloaded' }); // BASE: test a deployed site
     await p.waitForFunction(() => window.__site && window.__site.ready, null, { timeout: 60000 });
     await p.waitForFunction(() => getComputedStyle(document.getElementById('loader')).display === 'none', null, { timeout: 60000 });
     await p.waitForTimeout(2500);

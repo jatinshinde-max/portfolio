@@ -316,4 +316,11 @@ D:\portfolio\
   - Claude Chrome extension not usable from this cloud session (no computer attached). QA in headless Chromium, Firefox and WebKit,
     no physical devices. Recording: qa/v33/results/v332/opening-mobile-scrub.mp4.
   - Report: jatin-portfolio-final-v3.3.2-report.md. Preview dpl_3da7Y7Jck1v1p5BiQTx2EzuhMihp (c755475). Rollback: dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe.
-- [ ] Next: Jatin tests v3.3.2 on iPhone and desktop → approves → promote dpl_3da7Y7Jck1v1p5BiQTx2EzuhMihp (or a later READY deployment of the branch) to production
+- [02/01/2027] LAUNCH: v3.3.2 live at https://imaginatorstudio.com/ after Jatin's approval (desktop + iPhone review).
+  Production deployment dpl_FUWn43BhkaY8Rkm2efG1TQzRgFin, a production build of preview dpl_3da7Y7Jck1v1p5BiQTx2EzuhMihp (commit c755475).
+  Rollback: dpl_4CGsNiKGVL1EVEuXsvWzdzQ7mgMe (main @ f28c3fc). No DNS change.
+  - Verified without login: byte-identical page, HTTPS/HSTS, SEO/OG, robots, sitemap, both CVs, Opening, Worlds, films, 3D viewers, navigation.
+    Results in qa/v33/results/v332/production/ and report section 8.
+  - Non-critical: Linux WebKit sometimes restarts a Commercial film once in its first seconds (not in Chromium/Firefox; viewer unchanged
+    since v3.3.1); check on iPhone. Future work: jatin-post-launch-improvements.md.
+- [ ] Next: post-launch items in jatin-post-launch-improvements.md, each in its own preview. The production branch is still claude/busy-volta-5rtmib (main not updated).

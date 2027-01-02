@@ -1,0 +1,29 @@
+{
+ "browser": "webkit",
+ "dev": "mobile",
+ "slow": false,
+ "loaderGoneMs": 2949,
+ "top": {
+  "mode": "frames",
+  "proven": false,
+  "src": ""
+ },
+ "worldsFirstMotionMs": 0,
+ "overflow": {},
+ "maxMediaInFlight": 5,
+ "maxMediaSet": [
+  "JON%20wave.glb",
+  "V14.mp4",
+  "H5.mp4",
+  "H26.mp4",
+  "V7.mp4"
+ ],
+ "consoleErrors": [],
+ "pageErrors": [],
+ "failedRequests": [],
+ "httpErrors": [],
+ "cls": 0,
+ "longTasks": 0,
+ "heapMB": null,
+ "videosPlaying": []
+}
